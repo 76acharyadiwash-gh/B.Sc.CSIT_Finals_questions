@@ -1,5 +1,8 @@
-# Local scrape artifacts, not part of the published bank
-work/raw/
+# Sources, build artifacts and research files kept locally
+/assets/fonts/
+/build/
+/third.md
+/work/
 
 # macOS
 .DS_Store
@@ -7,6 +10,3 @@ work/raw/
 # Python cache
 __pycache__/
 *.pyc
-
-# Build helper binary
-work/ocr

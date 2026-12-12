@@ -20,7 +20,7 @@ Each third semester subject has two parts:
 1. **Question Pattern Guide** – chapter summary, ranked chapters with marks share, topic tables, the three most recent papers, rarely asked topics and possible combined questions. All figures here are estimates from past papers, not predictions.
 2. **Chapter-wise Past Questions** – every question placed under its official syllabus unit, oldest paper first, each tagged with its year and marks. Questions that span two units appear in both, with the marks split equally.
 
-The questions and syllabus were taken from `third.md`. Papers that could not be found (2076 for all subjects, and 2074 for four of the subjects) are reported as gaps rather than reconstructed. See `work/AUDIT.md` for the full source audit and `work/mapping.csv` for the per-question unit map.
+Papers that could not be found (2076 for all subjects, and 2074 for four of the subjects) are reported as gaps rather than reconstructed.
 
 ## How to Use
 
@@ -28,19 +28,6 @@ The questions and syllabus were taken from `third.md`. Papers that could not be 
 - Use the table of contents or the PDF bookmarks to jump to a subject, part or unit.
 - Review recurring topics, then practise the unit-wise past questions.
 - Cross-check with the official TU syllabus, textbooks, class notes and original past papers.
-
-## Rebuilding
-
-The PDFs are generated with Tectonic (XeTeX) from the data in `work/`:
-
-```sh
-cd work
-python3 -c "import build; [build.subject_doc(s) for s in build.ORDER]; build.merged_doc()"
-cd ../build
-tectonic BSc_CSIT_III_Semester_Question_Bank.tex
-```
-
-`python3 work/verify.py` checks the merged PDF against `work/final.json` (tags, page numbers, unit starts, question counts, forbidden text).
 
 ## Disclaimer
 
