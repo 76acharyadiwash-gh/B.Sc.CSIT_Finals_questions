@@ -1,0 +1,12 @@
+# Local scrape artifacts, not part of the published bank
+work/raw/
+
+# macOS
+.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Build helper binary
+work/ocr

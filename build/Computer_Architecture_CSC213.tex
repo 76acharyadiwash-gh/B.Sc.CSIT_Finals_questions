@@ -1,0 +1,749 @@
+
+\documentclass[11pt,a4paper]{article}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{Gelasio}[Path=../assets/fonts/,Extension=.ttf,UprightFont=Gelasio-Regular,BoldFont=Gelasio-Bold,ItalicFont=Gelasio-Italic,BoldItalicFont=Gelasio-BoldItalic]
+\setmathfont{STIX Two Math}
+\usepackage[a4paper,left=18mm,right=18mm,top=20mm,bottom=22mm]{geometry}
+\usepackage{xcolor}
+\usepackage{soul}
+\definecolor{tagyellow}{HTML}{FFF2A8}
+\sethlcolor{tagyellow}
+\definecolor{footgray}{HTML}{595959}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=black,urlcolor=black,pdfstartview={},
+  pdftitle={B.Sc. CSIT III Semester - Question Bank},
+  pdfauthor={Diwash Acharya},
+  pdfsubject={Tribhuvan University, B.Sc. CSIT third semester past questions}}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage{adjustbox}
+\usepackage{fontawesome5}
+\usepackage{newunicodechar}
+\newunicodechar{≤}{\ensuremath{\leq}}
+\newunicodechar{≥}{\ensuremath{\geq}}
+\newunicodechar{−}{\ensuremath{-}}
+\newunicodechar{×}{\ensuremath{\times}}
+\newunicodechar{±}{\ensuremath{\pm}}
+\newunicodechar{°}{\ensuremath{^\circ}}
+\newunicodechar{Σ}{\ensuremath{\Sigma}}
+\newunicodechar{∑}{\ensuremath{\sumop}}
+\newunicodechar{α}{\ensuremath{\alpha}}
+\newunicodechar{∫}{\ensuremath{\intop}}
+\newunicodechar{∇}{\ensuremath{\nabla}}
+\newunicodechar{²}{\ensuremath{^{2}}}
+\newunicodechar{³}{\ensuremath{^{3}}}
+\newunicodechar{₁}{\ensuremath{_{1}}}
+\newunicodechar{₂}{\ensuremath{_{2}}}
+\newunicodechar{₃}{\ensuremath{_{3}}}
+\newunicodechar{₄}{\ensuremath{_{4}}}
+\newunicodechar{’}{'}
+\newunicodechar{–}{--}
+\pagestyle{fancy}
+\fancyhf{}
+\newcommand{\footlabel}{B.Sc. CSIT III Semester, TU}
+\newcommand{\setfooter}[1]{\gdef\footlabel{#1}}
+\fancyfoot[L]{\fontsize{8.5}{10}\selectfont\color{footgray}\footlabel}
+\fancyfoot[R]{\fontsize{8.5}{10}\selectfont\color{footgray}Page \thepage\ of \pageref{LastPage}}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\newcommand{\qtag}[1]{{\fontsize{9}{10.8}\selectfont\bfseries\hl{#1}}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\fontsize{10.5}{14.2}\selectfont
+
+\clearpage
+\hypertarget{s-csc208}{}
+\label{s-csc208}
+\hypertarget{p1-csc208}{}
+\label{p1-csc208}
+\pdfbookmark[0]{Computer Architecture (CSC213)}{s-csc208}
+\pdfbookmark[1]{Part 1: Question Pattern Guide}{p1-csc208}
+\setfooter{Computer Architecture (CSC213) --- B.Sc. CSIT III Semester, TU}
+\begin{center}
+{\fontsize{17}{21}\selectfont Computer Architecture (CSC213)}\\[3pt]
+{\fontsize{11}{14}\selectfont Question Pattern Guide, BSc CSIT, 3rd Semester, TU}
+\end{center}
+\vspace{4pt}
+Based on 10 papers: 2075, 2077, 2078, 2079, 2080, 2081, 2082, 2083, including 2075 Paper 2, plus the CA model set. 2076 and 2074 are not available at the source.\par
+\vspace{3pt}
+Group A questions carry 10 marks each and Group B questions 5 each (Computer Architecture 2075 Paper 2 uses 6). Marks below are the marks \emph{set} in the paper, which average about 77 per paper, while a student answers 60. Where one question covers two or more units, its marks are split equally.
+\par\vspace{6pt}
+{\fontsize{12.5}{15}\selectfont\bfseries Section 1: Repeated Questions (Chapter-wise)}
+\par\vspace{4pt}
+Chapters are listed from most to least frequent. Topics inside each chapter are also listed most frequent first.\par
+\vspace{4pt}
+{\fontsize{11}{13}\selectfont\bfseries Chapter summary}\par
+\vspace{2pt}
+\begin{center}\fontsize{9}{11}\selectfont
+\begin{tabularx}{\linewidth}{@{}r >{\raggedright\arraybackslash}X c c r@{}}
+\toprule
+\textbf{Rank} & \textbf{Chapter} & \textbf{Papers} & \textbf{Avg marks} & \textbf{Share}\\
+ & & \textbf{appeared in} & \textbf{per paper} & \\
+\midrule
+1 & Unit 6: Pipelining & 9 of 10 & 11.2 & 14.6\%\\
+2 & Unit 7: Computer Arithmetic & 10 of 10 & 11.1 & 14.5\%\\
+3 & Unit 8: Input Output Organization & 10 of 10 & 10.8 & 14.2\%\\
+4 & Unit 3: Basic Computer Organization and Design & 10 of 10 & 10.2 & 13.3\%\\
+5 & Unit 5: Central Processing Unit & 10 of 10 & 10.2 & 13.3\%\\
+6 & Unit 4: Microprogrammed Control & 10 of 10 & 7.3 & 9.5\%\\
+7 & Unit 9: Memory Organization & 10 of 10 & 7.1 & 9.3\%\\
+8 & Unit 2: Register Transfer and Microoperations & 8 of 10 & 4.6 & 6\%\\
+9 & Unit 1: Data Representation & 6 of 10 & 4.1 & 5.3\%\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\vspace{5pt}
+\vspace{2pt}
+{\fontsize{11.5}{14}\selectfont\bfseries 1. Unit 6: Pipelining}\par
+{\itshape\fontsize{9.5}{12}\selectfont Average: 11.2 marks per paper}\par
+\vspace{1pt}
+\begin{center}\fontsize{9}{11}\selectfont
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X p{0.42\linewidth} r@{}}
+\toprule
+\textbf{Topic} & \textbf{Years asked} & \textbf{Usual marks}\\
+\midrule
+Flynn's Classification & 2075, 2080, 2081, 2083, Model Set & 5 to 10\\
+Pipelining Concept and Speedup & 2077, 2078, 2081, 2082 & 5 to 10\\
+Pipeline Hazards & 2075, 2079, 2080 & 5 to 10\\
+Instruction and Arithmetic Pipelines & 2075, 2083 & 5 to 10\\
+Interconnection Networks & 2075, 2078 & 5\\
+Vector Processing & 2082 & 5\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\vspace{2pt}
+{\fontsize{11.5}{14}\selectfont\bfseries 2. Unit 7: Computer Arithmetic}\par
+{\itshape\fontsize{9.5}{12}\selectfont Average: 11.1 marks per paper}\par
+\vspace{1pt}
+\begin{center}\fontsize{9}{11}\selectfont
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X p{0.42\linewidth} r@{}}
+\toprule
+\textbf{Topic} & \textbf{Years asked} & \textbf{Usual marks}\\
+\midrule
+Booth Multiplication & 2075 (Paper 2), 2077, 2078, 2080, 2083, Model Set & 5 to 10\\
+Non-Restoring Division & 2075, 2075 (Paper 2), 2077, 2078, 2082, Model Set & 5 to 10\\
+Restoring Division & 2079 & 10\\
+Signed Addition and Subtraction & 2081 & 10\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\vspace{2pt}
+{\fontsize{11.5}{14}\selectfont\bfseries 3. Unit 8: Input Output Organization}\par
+{\itshape\fontsize{9.5}{12}\selectfont Average: 10.8 marks per paper}\par
+\vspace{1pt}
+\begin{center}\fontsize{9}{11}\selectfont
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X p{0.42\linewidth} r@{}}
+\toprule
+\textbf{Topic} & \textbf{Years asked} & \textbf{Usual marks}\\
+\midrule
+Direct Memory Access & 2075, 2075 (Paper 2), 2078, 2079, 2080, 2082, 2083, Model Set & 5 to 10\\
+Programmed and Interrupt-Driven I/O & 2075 (Paper 2), 2077, 2081 & 5 to 10\\
+I/O Interface and Buses & 2075 (Paper 2) & 6 to 10\\
+Isolated versus Memory-Mapped I/O & 2077, Model Set & 5\\
+Asynchronous Data Transfer & 2082 & 5\\
+Data Communication Processor & 2075 (Paper 2) & 6\\
+Input-Output Processor & 2083 & 5\\
+Priority Interrupt & 2081 & 10\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\vspace{2pt}
+{\fontsize{11.5}{14}\selectfont\bfseries 4. Unit 3: Basic Computer Organization and Design}\par
+{\itshape\fontsize{9.5}{12}\selectfont Average: 10.2 marks per paper}\par
+\vspace{1pt}
+\begin{center}\fontsize{9}{11}\selectfont
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X p{0.42\linewidth} r@{}}
+\toprule
+\textbf{Topic} & \textbf{Years asked} & \textbf{Usual marks}\\
+\midrule
+Instruction Format and Instruction Set & 2075 (Paper 2), 2078, 2081, 2083, Model Set & 5 to 10\\
+Common Bus System & 2078, 2079, 2080, 2081 & 5\\
+Instruction Cycle and Interrupt Cycle & 2077, 2080, 2081, 2082 & 5 to 10\\
+Basic Computer Organization & 2075, Model Set & 5 to 10\\
+Memory Reference Instructions & 2082 & 5\\
+Stored Program Concept & 2075 & 5\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\vspace{2pt}
+{\fontsize{11.5}{14}\selectfont\bfseries 5. Unit 5: Central Processing Unit}\par
+{\itshape\fontsize{9.5}{12}\selectfont Average: 10.2 marks per paper}\par
+\vspace{1pt}
+\begin{center}\fontsize{9}{11}\selectfont
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X p{0.42\linewidth} r@{}}
+\toprule
+\textbf{Topic} & \textbf{Years asked} & \textbf{Usual marks}\\
+\midrule
+RISC versus CISC & 2075, 2075 (Paper 2), 2079, 2080, 2081 & 5 to 10\\
+Addressing Modes & 2077, 2078, 2079, 2082, 2083 & 5 to 10\\
+Data Transfer and Manipulation Instructions & 2075 (Paper 2), 2078, 2079, Model Set & 5 to 6\\
+CPU Organization and Program Control & 2079, 2080, 2083 & 5\\
+Instruction Formats & 2077 & 5\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\vspace{2pt}
+{\fontsize{11.5}{14}\selectfont\bfseries 6. Unit 4: Microprogrammed Control}\par
+{\itshape\fontsize{9.5}{12}\selectfont Average: 7.3 marks per paper}\par
+\vspace{1pt}
+\begin{center}\fontsize{9}{11}\selectfont
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X p{0.42\linewidth} r@{}}
+\toprule
+\textbf{Topic} & \textbf{Years asked} & \textbf{Usual marks}\\
+\midrule
+Hardwired versus Microprogrammed Control & 2075, 2075 (Paper 2), 2077, 2078, 2083, Model Set & 5 to 10\\
+Microprogram Sequencer & 2079, 2080, 2082, 2083 & 5 to 10\\
+Microprogram and Control Word & 2080, 2082 & 5\\
+Conditional Branch and Mapping & 2081 & 5\\
+Microinstruction Format & 2078 & 5\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\vspace{2pt}
+{\fontsize{11.5}{14}\selectfont\bfseries 7. Unit 9: Memory Organization}\par
+{\itshape\fontsize{9.5}{12}\selectfont Average: 7.1 marks per paper}\par
+\vspace{1pt}
+\begin{center}\fontsize{9}{11}\selectfont
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X p{0.42\linewidth} r@{}}
+\toprule
+\textbf{Topic} & \textbf{Years asked} & \textbf{Usual marks}\\
+\midrule
+Cache Mapping Techniques & 2075 (Paper 2), 2077, 2078, 2079, 2081, 2082, 2083 & 5 to 10\\
+Cache Memory & 2080, Model Set & 5\\
+Associative Memory & 2075 & 5\\
+Memory Hierarchy and Characteristics & 2075 (Paper 2) & 6\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\vspace{2pt}
+{\fontsize{11.5}{14}\selectfont\bfseries 8. Unit 2: Register Transfer and Microoperations}\par
+{\itshape\fontsize{9.5}{12}\selectfont Average: 4.6 marks per paper}\par
+\vspace{1pt}
+\begin{center}\fontsize{9}{11}\selectfont
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X p{0.42\linewidth} r@{}}
+\toprule
+\textbf{Topic} & \textbf{Years asked} & \textbf{Usual marks}\\
+\midrule
+Arithmetic Microoperations & 2079, 2082, 2083, Model Set & 5\\
+Register Transfer Language & 2077, 2079 & 5\\
+Logic Microoperations & 2075 (Paper 2) & 6\\
+Microoperations & 2080 & 5\\
+Shift Microoperations & 2081 & 5\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\vspace{2pt}
+{\fontsize{11.5}{14}\selectfont\bfseries 9. Unit 1: Data Representation}\par
+{\itshape\fontsize{9.5}{12}\selectfont Average: 4.1 marks per paper}\par
+\vspace{1pt}
+\begin{center}\fontsize{9}{11}\selectfont
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X p{0.42\linewidth} r@{}}
+\toprule
+\textbf{Topic} & \textbf{Years asked} & \textbf{Usual marks}\\
+\midrule
+Parity and Error Detection Codes & 2075 (Paper 2), 2081 & 5 to 6\\
+Signed Number Representation & 2079, 2083 & 5\\
+Arithmetic Overflow & 2080 & 5\\
+Binary Codes & 2082 & 5\\
+Error Correction Codes & 2080 & 5\\
+Floating Point and Fixed Point Representation & 2079 & 10\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\vspace{8pt}
+{\fontsize{11.5}{14}\selectfont\bfseries Recent trend: the three latest papers}\par
+\vspace{2pt}
+Assigned marks per unit in 2083, 2082, 2081. Each column adds to 75 printed marks.\par
+\vspace{2pt}
+\begin{center}\fontsize{9}{11}\selectfont
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X r r r r@{}}
+\toprule
+\textbf{Unit} & \textbf{2083} & \textbf{2082} & \textbf{2081} & \textbf{Average}\\
+\midrule
+Unit 1: Data Representation & 5 & 5 & 5 & 5\\
+Unit 2: Register Transfer and Microoperations & 5 & 5 & 5 & 5\\
+Unit 3: Basic Computer Organization and Design & 5 & 15 & 15 & 11.7\\
+Unit 4: Microprogrammed Control & 10 & 7.5 & 2.5 & 6.7\\
+Unit 5: Central Processing Unit & 10 & 5 & 2.5 & 5.8\\
+Unit 6: Pipelining & 12.5 & 15 & 15 & 14.2\\
+Unit 7: Computer Arithmetic & 10 & 10 & 10 & 10\\
+Unit 8: Input Output Organization & 7.5 & 7.5 & 15 & 10\\
+Unit 9: Memory Organization & 10 & 5 & 5 & 6.7\\
+\midrule
+\textbf{Total} & \textbf{75} & \textbf{75} & \textbf{75} & \\
+\bottomrule
+\end{tabularx}
+\end{center}
+\clearpage
+{\fontsize{12.5}{15}\selectfont\bfseries Section 2: Rarely Asked Topics That Could Appear}
+\par\vspace{3pt}
+These topics are in the syllabus but have been asked only once or twice. If a paper avoids the obvious repeats, these are the next most likely sources. They are ordered by recency and syllabus weight.\par
+\vspace{3pt}
+\noindent\emph{Disclaimer:} The ranking, rarity labels and combined questions in this guide are estimates built only from the papers listed at the start of this guide. They are not predictions and do not guarantee that any question will appear in the examination.\par
+\vspace{4pt}
+{\fontsize{11}{13}\selectfont\bfseries High importance}\par
+\vspace{1pt}
+\begin{center}\fontsize{8.8}{10.6}\selectfont
+\begin{tabularx}{\linewidth}{@{}r l >{\raggedright\arraybackslash}p{0.34\linewidth} >{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{No.} & \textbf{Chapter} & \textbf{Topic} & \textbf{Why it could be asked}\\
+\midrule
+1 & Unit 8 & Input-Output Processor & Asked once, in 2083; the unit has 4 syllabus hours.\\
+2 & Unit 1 & Signed Number Representation & Asked twice, most recently in 2083; the unit has 4 syllabus hours.\\
+3 & Unit 6 & Instruction and Arithmetic Pipelines & Asked twice, most recently in 2083; the unit has 6 syllabus hours.\\
+4 & Unit 1 & Binary Codes & Asked once, in 2082; the unit has 4 syllabus hours.\\
+5 & Unit 3 & Memory Reference Instructions & Asked once, in 2082; the unit has 8 syllabus hours.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\vspace{4pt}
+{\fontsize{11}{13}\selectfont\bfseries Medium importance}\par
+\vspace{1pt}
+\begin{center}\fontsize{8.8}{10.6}\selectfont
+\begin{tabularx}{\linewidth}{@{}r l >{\raggedright\arraybackslash}p{0.34\linewidth} >{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{No.} & \textbf{Chapter} & \textbf{Topic} & \textbf{Why it could be asked}\\
+\midrule
+6 & Unit 6 & Vector Processing & Asked once, in 2082; the unit has 6 syllabus hours.\\
+7 & Unit 8 & Asynchronous Data Transfer & Asked once, in 2082; the unit has 4 syllabus hours.\\
+8 & Unit 4 & Microprogram and Control Word & Asked twice, most recently in 2082; the unit has 4 syllabus hours.\\
+9 & Unit 2 & Shift Microoperations & Asked once, in 2081; the unit has 5 syllabus hours.\\
+10 & Unit 4 & Conditional Branch and Mapping & Asked once, in 2081; the unit has 4 syllabus hours.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\vspace{4pt}
+{\fontsize{11}{13}\selectfont\bfseries Lower importance}\par
+\vspace{1pt}
+\begin{center}\fontsize{8.8}{10.6}\selectfont
+\begin{tabularx}{\linewidth}{@{}r l >{\raggedright\arraybackslash}p{0.34\linewidth} >{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{No.} & \textbf{Chapter} & \textbf{Topic} & \textbf{Why it could be asked}\\
+\midrule
+11 & Unit 7 & Signed Addition and Subtraction & Asked once, in 2081; the unit has 6 syllabus hours.\\
+12 & Unit 8 & Priority Interrupt & Asked once, in 2081; the unit has 4 syllabus hours.\\
+13 & Unit 1 & Parity and Error Detection Codes & Asked twice, most recently in 2081; the unit has 4 syllabus hours.\\
+14 & Unit 1 & Arithmetic Overflow & Asked once, in 2080; the unit has 4 syllabus hours.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\vspace{4pt}
+\vspace{2pt}
+{\fontsize{11.5}{14}\selectfont\bfseries Possible combined questions}\par
+\vspace{1pt}
+\begin{center}\fontsize{9}{11}\selectfont
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X l@{}}
+\toprule
+\textbf{Combination} & \textbf{Chapters involved}\\
+\midrule
+Microprogram and Control Word with Common Bus System with Flynn's Classification & Units 4, 3 and 6\\
+Floating Point and Fixed Point Representation with Restoring Division & Units 1 and 7\\
+Microprogram Sequencer with Addressing Modes & Units 4 and 5\\
+RISC versus CISC with Conditional Branch and Mapping & Units 5 and 4\\
+RISC versus CISC with Pipeline Hazards & Units 5 and 6\\
+Flynn's Classification with Input-Output Processor & Units 6 and 8\\
+Data Communication Processor with Instruction Format and Instruction Set & Units 8 and 3\\
+Direct Memory Access with Instruction Format and Instruction Set & Units 8 and 3\\
+Asynchronous Data Transfer with Microprogram and Control Word & Units 8 and 4\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\clearpage
+\hypertarget{p2-csc208}{}
+\label{p2-csc208}
+\pdfbookmark[1]{Part 2: Chapter-wise Past Questions}{p2-csc208}
+{\fontsize{14}{17}\selectfont\bfseries Part 2: Chapter-wise Past Questions}\par
+\vspace{2pt}
+Questions are grouped by official syllabus unit, oldest first. Repeats across years are kept; identical lines from one paper are not. A question spanning two units is printed in both with the marks split equally.\par
+\clearpage
+\clearpage
+\hypertarget{u-csc208-1}{}
+\label{u-csc208-1}
+\pdfbookmark[2]{Unit 1: Data Representation}{u-csc208-1}
+{\fontsize{14}{17}\selectfont\bfseries Unit 1: Data Representation (4 Hrs.)}\par
+\vspace{4pt}
+\begin{enumerate}[leftmargin=*,itemsep=5pt,topsep=2pt,label=\arabic*.]
+\item Explain the error detection codes with example
+\qtag{(2075 (Paper 2), 6 marks)}
+\item Differentiate between floating point representation and fixed point representation. Divide 23 by 9 using restoring division algorithm.
+\qtag{(2079, 10 marks --- shared with Unit 7: 5 marks each)}
+\item What are different methods for representing signed numbers? Represent (-71) in those formats.
+\qtag{(2079, 5 marks)}
+\item What is arithmetic overflow? How can it be detected?
+\qtag{(2080, 5 marks)}
+\item What do you mean by error correction codes? Explain any one of error correction technique.
+\qtag{(2080, 5 marks)}
+\item How parity bit is generated in even parity? Demonstrate with suitable table and circuit diagram.
+\qtag{(2081, 5 marks)}
+\item List different binary codes. Explain any two of the binary codes.
+\qtag{(2082, 5 marks)}
+\item What are the different methods of representing negative (signed) numbers in binary? Represent the decimal number \ensuremath{-}45 using those formats in 8-bit representation.
+\qtag{(2083, 5 marks)}
+\end{enumerate}
+\clearpage
+\hypertarget{u-csc208-2}{}
+\label{u-csc208-2}
+\pdfbookmark[2]{Unit 2: Register Transfer and Microoperations}{u-csc208-2}
+{\fontsize{14}{17}\selectfont\bfseries Unit 2: Register Transfer and Microoperations (5 Hrs.)}\par
+\vspace{4pt}
+\begin{enumerate}[leftmargin=*,itemsep=5pt,topsep=2pt,label=\arabic*.]
+\item Explain the logic micro instructions with practical example
+\qtag{(2075 (Paper 2), 6 marks)}
+\item Explain register transfer language with example
+\qtag{(2077, 5 marks)}
+\item Explain the binary adder-subtractor circuit with suitable diagram.
+\qtag{(2079, 5 marks)}
+\item What do you mean by Register Transfer Language? Explain the use of Register Transfer Language control function.
+\qtag{(2079, 5 marks)}
+\item What is micro operation? Explain different arithmetci microoperations.
+\qtag{(2080, 5 marks)}
+\item Explain different types of shift microoperations.
+\qtag{(2081, 5 marks)}
+\item List different arithmetic microoperations. Explain the 4-bit binary adder-subtractor.
+\qtag{(2082, 5 marks)}
+\item What is a micro-operation? Explain the hardware implementation that performs 4-bit addition and subtraction.
+\qtag{(2083, 5 marks)}
+\item Design a 4 bit binary Adder-Substractor circuit. Explain it.
+\qtag{(Model Set, 5 marks)}
+\end{enumerate}
+\clearpage
+\hypertarget{u-csc208-3}{}
+\label{u-csc208-3}
+\pdfbookmark[2]{Unit 3: Basic Computer Organization and Design}{u-csc208-3}
+{\fontsize{14}{17}\selectfont\bfseries Unit 3: Basic Computer Organization and Design (8 Hrs.)}\par
+\vspace{4pt}
+\begin{enumerate}[leftmargin=*,itemsep=5pt,topsep=2pt,label=\arabic*.]
+\item Explain the computer components.
+\qtag{(2075, 5 marks)}
+\item Explain the store-program concept with example.
+\qtag{(2075, 5 marks)}
+\item Write short notes on:
+\begin{enumerate}[label=(\roman*),leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item Data communication processor
+\item Computer Instructions
+\end{enumerate}
+\qtag{(2075 (Paper 2), 6 marks --- shared with Unit 8: 3 marks each)}
+\item Draw an instruction cycle state diagram with interrupt and explain it
+\qtag{(2077, 5 marks)}
+\item Explain the bus interconnection scheme with diagram.
+\qtag{(2078, 5 marks)}
+\item What do you mean by instruction format? Explain with an example.
+\qtag{(2078, 5 marks)}
+\item Explain common bus system for basic computer.
+\qtag{(2079, 5 marks)}
+\item Explain the instruction format of basic computer. Write down symbolic representation for FETCH routine.
+\qtag{(2080, 10 marks)}
+\item Write short notes on (any two)
+\begin{enumerate}[label=(\roman*),leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item Control ROM
+\item Common Bus System
+\item Flynn's Classification
+\end{enumerate}
+\qtag{(2080, 5 marks --- shared with Units 4 and 6: 1.7 marks each)}
+\item What is instruction format? Explain instruction formats of basic computer and give two examples of each type of instructions.
+\qtag{(2081, 5 marks)}
+\item What microoperations are performed in fetch phase of instruction cycle of basic computer? Explain with suitable circuit diagram.
+\qtag{(2081, 5 marks)}
+\item Explain common bus system of basic computer with a diagram.
+\qtag{(2081, 5 marks)}
+\item Describe the interrupt cycle. Explain the interrupt cycle with the required flowchart.
+\qtag{(2082, 10 marks)}
+\item Briefly explain memory reference instructions.
+\qtag{(2082, 5 marks)}
+\item What is an instruction? Explain the instruction format and memory structure of the basic computer.
+\qtag{(2083, 5 marks)}
+\item Explain instruction format in brief with example.
+\qtag{(Model Set, 10 marks)}
+\item Draw the basic computer flowchart and explain how it works.
+\qtag{(Model Set, 10 marks)}
+\item Write short notes on:
+\begin{enumerate}[label=(\roman*),leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item DMA
+\item Computer instruction.
+\end{enumerate}
+\qtag{(Model Set, 5 marks --- shared with Unit 8: 2.5 marks each)}
+\end{enumerate}
+\clearpage
+\hypertarget{u-csc208-4}{}
+\label{u-csc208-4}
+\pdfbookmark[2]{Unit 4: Microprogrammed Control}{u-csc208-4}
+{\fontsize{14}{17}\selectfont\bfseries Unit 4: Microprogrammed Control (4 Hrs.)}\par
+\vspace{4pt}
+\begin{enumerate}[leftmargin=*,itemsep=5pt,topsep=2pt,label=\arabic*.]
+\item Differentiate between hardwired control unit and a micro programmed control unit.
+\qtag{(2075, 5 marks)}
+\item Differentiate between hardwired control unit and microprogrammed control unit
+\qtag{(2075 (Paper 2), 6 marks)}
+\item Differentiate between hardwired control unit and microprogrammed control unit
+\qtag{(2077, 5 marks)}
+\item Differentiate between hardwired and microprogrammed control unit. Describe with example of microprogram sequencer used in microprogrammed control unit.
+\qtag{(2078, 10 marks)}
+\item Explain the symbolic microinstruction with example.
+\qtag{(2078, 5 marks)}
+\item Describe micro-programmed control unit. Explain different types of addressing modes with example.
+\qtag{(2079, 10 marks --- shared with Unit 5: 5 marks each)}
+\item What do you mean by sequencer? Explain with microprogram sequencer.
+\qtag{(2079, 5 marks)}
+\item Explain block diagram of microprogram sequencer in brief.
+\qtag{(2080, 5 marks)}
+\item Write short notes on (any two)
+\begin{enumerate}[label=(\roman*),leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item Control ROM
+\item Common Bus System
+\item Flynn's Classification
+\end{enumerate}
+\qtag{(2080, 5 marks --- shared with Units 3 and 6: 1.7 marks each)}
+\item Write short notes on: a) CISC b) Conditional branch
+\qtag{(2081, 5 marks --- shared with Unit 5: 2.5 marks each)}
+\item Explain the microprogram sequencer for control memory with the required figure.
+\qtag{(2082, 5 marks)}
+\item Write short notes on:
+a) Handshaking
+b) Control word
+\qtag{(2082, 5 marks --- shared with Unit 8: 2.5 marks each)}
+\item What is a microprogram? Differentiate between hardwired control and microprogrammed control units.
+\qtag{(2083, 5 marks)}
+\item Explain the microprogram sequencer with the necessary diagrams.
+\qtag{(2083, 5 marks)}
+\item Compare hardwired control with microprogrammed control unit.
+\qtag{(Model Set, 5 marks)}
+\end{enumerate}
+\clearpage
+\hypertarget{u-csc208-5}{}
+\label{u-csc208-5}
+\pdfbookmark[2]{Unit 5: Central Processing Unit}{u-csc208-5}
+{\fontsize{14}{17}\selectfont\bfseries Unit 5: Central Processing Unit (4 Hrs.)}\par
+\vspace{4pt}
+\begin{enumerate}[leftmargin=*,itemsep=5pt,topsep=2pt,label=\arabic*.]
+\item In the RISC architecture, what is meant by over lapping register window? Explain the relationship among register windows with over lapping register windows.
+\qtag{(2075, 10 marks)}
+\item Differentiate between CISC and RISC architectures.
+\qtag{(2075, 5 marks)}
+\item Explain the CISC architecture with example
+\qtag{(2075 (Paper 2), 6 marks)}
+\item Explain the data transfer instructions with example
+\qtag{(2075 (Paper 2), 6 marks)}
+\item Write codes using 3, 2 and 1 address instruction formats to perform the given operations.
+X = A/B + C \ensuremath{\times} D/C
+\qtag{(2077, 5 marks)}
+\item Explain the various addressing modes with example.
+\qtag{(2077, 5 marks)}
+\item Explain the various types of addressing modes and compare them algorithm, advantage and disadvantage.
+\qtag{(2078, 10 marks)}
+\item Explain the data transfer instructions with example
+\qtag{(2078, 5 marks)}
+\item Describe micro-programmed control unit. Explain different types of addressing modes with example.
+\qtag{(2079, 10 marks --- shared with Unit 4: 5 marks each)}
+\item Explain the data transfer and manipulation instruction with example.
+\qtag{(2079, 5 marks)}
+\item Write the program for the following statement using three, single, zero address instructions.
+X = (A*B+C-D) / (E+F*G)
+\qtag{(2079, 5 marks)}
+\item Write short notes on (any two):
+a. CISC
+b. Overlapped register
+c. Pipelining hazards
+\qtag{(2079, 5 marks --- shared with Unit 6: 2.5 marks each)}
+\item Write the program for following statement by using three, single, zero address instructions.
+X = (A+B*C-D)/(E*F+G)
+\qtag{(2080, 5 marks)}
+\item Differentiate between RISC and CISC architecture.
+\qtag{(2080, 5 marks)}
+\item Write short notes on: a) CISC b) Conditional branch
+\qtag{(2081, 5 marks --- shared with Unit 4: 2.5 marks each)}
+\item Explain any five addressing modes with an example of each.
+\qtag{(2082, 5 marks)}
+\item Explain any 4 addressing modes with an example of each.
+\qtag{(2083, 5 marks)}
+\item What is a stack? Use a stack in the evaluation of the postfix expression 5 6 2 - 3 2 \textasciicircum{} * 4 / + with a step-by-step description.
+\qtag{(2083, 5 marks)}
+\item Explain data transfer instruction with example.
+\qtag{(Model Set, 5 marks)}
+\end{enumerate}
+\clearpage
+\hypertarget{u-csc208-6}{}
+\label{u-csc208-6}
+\pdfbookmark[2]{Unit 6: Pipelining}{u-csc208-6}
+{\fontsize{14}{17}\selectfont\bfseries Unit 6: Pipelining (6 Hrs.)}\par
+\vspace{4pt}
+\begin{enumerate}[leftmargin=*,itemsep=5pt,topsep=2pt,label=\arabic*.]
+\item Explain the Flynn's classification of computer architectures with diagrams.
+\qtag{(2075, 10 marks)}
+\item What are the different types of pipe line hazards? Explain each pipe line hazard with example.
+\qtag{(2075, 10 marks)}
+\item Differentiate between instruction pipeline and an arithmetic pipeline.
+\qtag{(2075, 5 marks)}
+\item Explain an inter connection network and its use.
+\qtag{(2075, 5 marks)}
+\item What do you mean by pipeline? Explain with space time diagram for a six segmented pipeline showing the time it takes to process eight tasks.
+\qtag{(2077, 10 marks)}
+\item How performance of computer is increased using pipeline? Explain with practical example
+\qtag{(2077, 5 marks)}
+\item Explain an instrction pipeline with an example.
+\qtag{(2078, 5 marks)}
+\item Draw a three dimensonal hypercube and explain with example.
+\qtag{(2078, 5 marks)}
+\item Write short notes on (any two):
+a. CISC
+b. Overlapped register
+c. Pipelining hazards
+\qtag{(2079, 5 marks --- shared with Unit 5: 2.5 marks each)}
+\item What do you mean by pipelining concept? Discuss various pipeline hazards and their solutions in detail.
+\qtag{(2080, 5 marks)}
+\item Write short notes on (any two)
+\begin{enumerate}[label=(\roman*),leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item Control ROM
+\item Common Bus System
+\item Flynn's Classification
+\end{enumerate}
+\qtag{(2080, 5 marks --- shared with Units 4 and 3: 1.7 marks each)}
+\item What is pipelining? Explain pipelining using 4-segment instruction cycle. What are its advantages?
+\qtag{(2081, 10 marks)}
+\item What do you understand by Flynn's classification? Explain.
+\qtag{(2081, 5 marks)}
+\item Explain pipelining processing with an example of your own. Illustrate the pipelining speed-up equations under various conditions.
+\qtag{(2082, 10 marks)}
+\item Define vector operation. Explain the concept of vector operation with an example of matrix multiplication.
+\qtag{(2082, 5 marks)}
+\item What do you mean by pipelining in computer architecture? Explain the concept of instruction-level pipelining using a four-segment pipeline with a space-time diagram processing six instructions. Derive the speedup formula for an n-segment pipeline.
+\qtag{(2083, 10 marks)}
+\item Write short notes on:
+a) Flynn’s Classification
+b) Input-Output Processor
+\qtag{(2083, 5 marks --- shared with Unit 8: 2.5 marks each)}
+\item Give the brief concept of Flynn's classification.
+\qtag{(Model Set, 5 marks)}
+\end{enumerate}
+\clearpage
+\hypertarget{u-csc208-7}{}
+\label{u-csc208-7}
+\pdfbookmark[2]{Unit 7: Computer Arithmetic}{u-csc208-7}
+{\fontsize{14}{17}\selectfont\bfseries Unit 7: Computer Arithmetic (6 Hrs.)}\par
+\vspace{4pt}
+\begin{enumerate}[leftmargin=*,itemsep=5pt,topsep=2pt,label=\arabic*.]
+\item Divide 10/4 using non-restoring division.
+\qtag{(2075, 5 marks)}
+\item Write down the non-restoring division flowchart algorithm and divide 5/3 using non-restoring division.
+\qtag{(2075 (Paper 2), 10 marks)}
+\item Describe the steps of multiplication process using Booth algorithm with example
+\qtag{(2075 (Paper 2), 6 marks)}
+\item Explain Booth multiplication algorithm with hardware implementation diagram. Multiply (-4) x (-3) using Booth multiplication algorithm.
+\qtag{(2077, 10 marks)}
+\item Differentiate between restoring division and non-restoring division
+\qtag{(2077, 5 marks)}
+\item Explain the non-restoring division algorithm with flow chart, and hardware implementation diagram. Divide 10/3 using restoring division.
+\qtag{(2078, 10 marks)}
+\item Explain the Booth Multiplication algorithm with example.
+\qtag{(2078, 5 marks)}
+\item Differentiate between floating point representation and fixed point representation. Divide 23 by 9 using restoring division algorithm.
+\qtag{(2079, 10 marks --- shared with Unit 1: 5 marks each)}
+\item Explain the working of Booth's multiplication algorithm and perform multiplication of 50 and (-13) using the same algorithm.
+\qtag{(2080, 10 marks)}
+\item Draw flowchart for addition and subtraction of signed 2's complement numbers and perform the operation (90-43).
+\qtag{(2081, 10 marks)}
+\item Differentiate between restoring and non-restoring division algorithms. Explain the restoring division algorithm with an example of your own.
+\qtag{(2082, 10 marks)}
+\item Explain the Booth multiplication algorithm with a flowchart and hardware implementation diagram. Using Booth’s algorithm, multiply +6 \ensuremath{\times} (\ensuremath{-}5) in 5-bit signed 2’s complement representation, showing all steps clearly in a table.
+\qtag{(2083, 10 marks)}
+\item Compare non-restoring division algorith with restoring algorithm. Divide 10/3 using restoring division.
+\qtag{(Model Set, 10 marks)}
+\item Multiply 50 and (-13) using the Booth's algorithm.
+\qtag{(Model Set, 5 marks)}
+\end{enumerate}
+\clearpage
+\hypertarget{u-csc208-8}{}
+\label{u-csc208-8}
+\pdfbookmark[2]{Unit 8: Input Output Organization}{u-csc208-8}
+{\fontsize{14}{17}\selectfont\bfseries Unit 8: Input Output Organization (4 Hrs.)}\par
+\vspace{4pt}
+\begin{enumerate}[leftmargin=*,itemsep=5pt,topsep=2pt,label=\arabic*.]
+\item How does DMA controller work? Give an example of DMA data transfer
+\qtag{(2075, 5 marks)}
+\item What is input output interface? Differentiate between Input-output bus and memory bus?
+\qtag{(2075 (Paper 2), 10 marks)}
+\item Explain the input-output interrupt with example
+\qtag{(2075 (Paper 2), 6 marks)}
+\item Differentiate between I/O bus and interface modules
+\qtag{(2075 (Paper 2), 6 marks)}
+\item What are the major differentiate between Input-output processor (IOP) and direct memory Access (DMA)
+\qtag{(2075 (Paper 2), 6 marks)}
+\item Write short notes on:
+\begin{enumerate}[label=(\roman*),leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item Data communication processor
+\item Computer Instructions
+\end{enumerate}
+\qtag{(2075 (Paper 2), 6 marks --- shared with Unit 3: 3 marks each)}
+\item Define I/O interface. Comparison between programmed I/O, Interrupt driven I/O and direct memory access (DMA).
+\qtag{(2077, 10 marks)}
+\item Differentiate between isolated versus memory mapped I/O
+\qtag{(2077, 5 marks)}
+\item What are the major differentiate between Input-output processor (IOP) and direct memory Access (DMA)
+\qtag{(2078, 5 marks)}
+\item Explain Direct Memory Acess with suitable diagram.
+\qtag{(2079, 5 marks)}
+\item What is DMA? Explain the DMA controller with block diagram. How the DMA interact with I/O device.
+\qtag{(2080, 10 marks)}
+\item What do you understand by priority interrupt? Explain polling, daisy-chaining and parallel priority interrupt.
+\qtag{(2081, 10 marks)}
+\item Why I/O interface is important? Discuss the concept of programmed I/O with suitable flowchart.
+\qtag{(2081, 5 marks)}
+\item Illustrate the working mechanism of Direct Memory Access (DMA) in association with the concept of cycle stealing. How is DMA different from IOP?
+\qtag{(2082, 5 marks)}
+\item Write short notes on:
+a) Handshaking
+b) Control word
+\qtag{(2082, 5 marks --- shared with Unit 4: 2.5 marks each)}
+\item Explain Direct Memory Access (DMA) with a block diagram of a DMA controller. Describe the sequence of operations that takes place during a DMA data transfer.
+\qtag{(2083, 5 marks)}
+\item Write short notes on:
+a) Flynn’s Classification
+b) Input-Output Processor
+\qtag{(2083, 5 marks --- shared with Unit 6: 2.5 marks each)}
+\item Differentiate between memory mapped i/o and isolated i/o.
+\qtag{(Model Set, 5 marks)}
+\item Write short notes on:
+\begin{enumerate}[label=(\roman*),leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item DMA
+\item Computer instruction.
+\end{enumerate}
+\qtag{(Model Set, 5 marks --- shared with Unit 3: 2.5 marks each)}
+\end{enumerate}
+\clearpage
+\hypertarget{u-csc208-9}{}
+\label{u-csc208-9}
+\pdfbookmark[2]{Unit 9: Memory Organization}{u-csc208-9}
+{\fontsize{14}{17}\selectfont\bfseries Unit 9: Memory Organization (4 Hrs.)}\par
+\vspace{4pt}
+\begin{enumerate}[leftmargin=*,itemsep=5pt,topsep=2pt,label=\arabic*.]
+\item Define associative memory. Explain with block diagram how it can be implemented
+\qtag{(2075, 5 marks)}
+\item Explain the mapping process. Differentiate between direct mapping and associate mapping.
+\qtag{(2075 (Paper 2), 10 marks)}
+\item What are the main characteristics of memory system? Explain
+\qtag{(2075 (Paper 2), 6 marks)}
+\item Give the appropriate reasons why replacement algorithm is required in associative mapping?
+\qtag{(2077, 5 marks)}
+\item What are the advantage and disadvantage of direct mapping and associative mapping between cache and main memory?
+\qtag{(2078, 5 marks)}
+\item What is cache memory? Explain the mapping process. Differentiate between direct mapping and associate mapping.
+\qtag{(2079, 10 marks)}
+\item What is cache memory? Explain the elements of cache design.
+\qtag{(2080, 5 marks)}
+\item What is meant by cache mapping? Explain working of direct mapping with suitable block diagram.
+\qtag{(2081, 5 marks)}
+\item Describe temporal locality and spatial locality. Differentiate between associative mapping and set-associative mapping in cache memory.
+\qtag{(2082, 5 marks)}
+\item Explain the concept of cache memory and its importance in the memory hierarchy. Describe the three cache mapping techniques with suitable diagrams. Also explain write-through and write-back cache write policies in brief.
+\qtag{(2083, 10 marks)}
+\item What is cache memory any why do we need it?
+\qtag{(Model Set, 5 marks)}
+\end{enumerate}
+\end{document}

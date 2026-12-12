@@ -1,0 +1,417 @@
+====================================================================================================
+PAPER csc207 :: model-set-i :: Tribhuvan University Institute of Science and Technology Model Set I
+--- Q1 [Group A] Attempts any two questions
+P: Derive the formula for Newton Raphson method. Solve the equation x 4 - x - 10 = 0 using Newton Raphson method assuming error precision is 0.01. Discuss drawback for this method.
+--- Q2 [Group A] Attempts any two questions
+P: How interpolation differs from regression? Write down algorithm and program for Lagrange interpolation.
+--- Q3 [Group A] Attempts any two questions
+P: Why partial pivoting is used with Naive Gauss Elimination method? Solve the following system of equations using Gauss Elimination method with partial pivoting? How Gauss Jordan method differs from Gauss elimination method?
+P: 2x + 2y - z = 6
+P: 4x + 2y + 3z = 4
+P: x + y + z = 0
+--- Q4 [Group B] Attempts any eight questions
+P: Construct Newton’s forward difference table for the given data points and approximate the value of f(x) at x = 12.
+TABLE:
+  | x | 10 | 20 | 30 | 40 | 50
+  | F(x) | 0.173 | 0.342 | 0.5 | 0.643 | 0.766
+--- Q5 [Group B] Attempts any eight questions
+P: How Simpson's 1/3 rule differs from Trapezoidal rule? Drive the formula for Simson's 1/3 rule.
+--- Q6 [Group B] Attempts any eight questions
+P: Solve \(\frac{dy}{dx} = 3xy\); y(0) = 1 for y(0.3) taking h = 0.1 by Euler's method.
+--- Q7 [Group B] Attempts any eight questions
+P: A plate of dimension 18cm x 18cm is subjected to temperatures as follows: left side at \(100^{0}c\), right side at \(200^{0}c\). Upper part at \(50^{0}c\), and lower at \(150^{0}c\). If square grid length of 6cm x 6cm is assumed, what will be the temperature at the interior nodes?
+--- Q8 [Group B] Attempts any eight questions
+P: Fit the curve \(y = ae^{bx}\) through the following data points.
+TABLE:
+  | x | 0 | 1 | 3 | 5 | 7 | 9
+  | y | 1.0 | 0.891 | 0.708 | 0.563 | 0.447 | 0.355
+--- Q9 [Group B] Attempts any eight questions
+P: How Doolittle LU decomposition differs from Crout's Decomposition? Factorize \(\begin{bmatrix}3 & 2 & 1\\ 2 & 3 & 2\\ 1 & 2 & 3\end{bmatrix}\) by Crout's method.
+--- Q10 [Group B] Attempts any eight questions
+P: Solve a boundary value problem by using shooting method \(\frac{d^2y}{dx^2} = 6x\), y(1) = 2, y(2) = 9
+--- Q11 [Group B] Attempts any eight questions
+P: Evaluate the following integration using Romberg integration.
+P: \(\int_{0}^{1} \frac{sinx}{x} dx\)
+--- Q12 [Group B] Attempts any eight questions
+P: Solve the non linear equation logx - cosx = 0 by using false position method correct to four decimal places.
+====================================================================================================
+PAPER csc207 :: model-set-ii :: Tribhuvan University Institute of Science and Technology Model Set Ii
+--- Q1 [SECTION A] Attempt any TWO question.
+P: What do you mean by ill condition? Compare Gauss elimination method and Gauss jordan method of solving simultaneous equations.
+P: Using Gauss jordan method solve the given system of equation
+P: 6x 1 - 2x 2 + x 3 = 11
+P: x 1 + 2x 2 - 5x 3 = -1
+P: -2x 1 + 7x 2 + 2x 3 = 5
+--- Q2 [SECTION A] Attempt any TWO question.
+P: Define the terms interpolation and extrapolation. Find the Langrange interpolation polynomial to fit the following data and find value of y(10).
+TABLE:
+  | x | 5 | 6 | 9 | 11
+  | y | 12 | 13 | 14 | 16
+--- Q3 [SECTION A] Attempt any TWO question.
+P: Solve the ordinary differential equation given below by using Eular,s method. And calculate the value of y' = 3x 2 + 1 ; y(0) = 2, when
+LIST:
+  - h = 0.5
+  - h = 0.25
+--- Q4 [SECTION B] Attempt any EIGHT question.
+P: Write down the program for solving ordinary differential equation using Heun's method.
+--- Q5 [SECTION B] Attempt any EIGHT question.
+P: Find the missing term in the following using Newton's divided difference formula.
+TABLE:
+  | x | 0 | 1 | 2 | 3 | 4
+  | y | 1 | 3 | 9 | .... | 81
+--- Q6 [SECTION B] Attempt any EIGHT question.
+P: Using a method of least square find the relation of the form y = ax+b
+TABLE:
+  | x | 0.301 | 0.4771 | 0.6021 | 0.6990
+  | y | 1.4440 | 1.7931 | 2.0414 | 2.2068
+--- Q7 [SECTION B] Attempt any EIGHT question.
+P: Find the largest eigen value and the corresponding eigen vector of the following matrix :
+P: \(\begin{bmatrix}1 & 2 & 0\\ 2 & 1 & 0\\ 0 & 0 & -1\end{bmatrix}\).
+--- Q8 [SECTION B] Attempt any EIGHT question.
+P: Factorize the matrix using Cholesky's decomposition.
+P: \(\begin{bmatrix}1 & 2 & 3\\ 2 & 8 & 22\\ 3 & 22 & 82\end{bmatrix}\).
+--- Q9 [SECTION B] Attempt any EIGHT question.
+P: Use Romberg estimate to evaluate R(2,2)
+P: $$∫\frac{{1}}{{1+x}} $$ from 0 to 2.
+--- Q10 [SECTION B] Attempt any EIGHT question.
+P: Calculate the integral value of the following tabulated function from x = 0 to x = 1.6 using simpson's 3/8 rule.
+TABLE:
+  | x | 0 | 0.2 | 0.4 | 0.6 | 0.8 | 1.0 | 1.2 | 1.4 | 1.6
+  | f(x) | 0 | 0.24 | 0.55 | 0.92 | 1.63 | 1.84 | 2.37 | 2.95 | 3.56
+--- Q11 [SECTION B] Attempt any EIGHT question.
+P: Solve the Poison's equation over the square domain 0 ≤ x ≤ 1.5, 0 ≤ y ≤ 1.5 with f = 0 on the boundary and h = 0.5.
+--- Q12 [SECTION B] Attempt any EIGHT question.
+P: Estimate a real root of the following non-linear equation using bisection method correct upto three significant figure x 2 - e -x = 3.
+====================================================================================================
+PAPER csc207 :: 2083 :: Tribhuvan University Institute of Science and Technology 2083
+--- Q1 [Group A] Attempt any TWO questions:
+P: Define rate of convergence in numerical methods. Derive the secant method for solving non-linear equations and, using this method, solve sin x − 0.4x = 0 correct up to four decimal places.
+--- Q2 [Group A] Attempt any TWO questions:
+P: How does pivoting improve the accuracy of the solution in Gauss elimination? Explain how the Gauss elimination method differs from the Gauss-Jordan method. Solve the following system of linear equations using Gauss elimination with partial pivoting:
+P: 2x + 3y − z = 5 4x − y + 3z = 11 x + 2y + 2z = 8
+--- Q3 [Group A] Attempt any TWO questions:
+P: Why is numerical integration used in practical applications instead of analytical integration? Write an algorithm and a program to compute the integration using composite Simpson’s 3/8 rule.
+--- Q4 [Group B] Attempt any EIGHT questions
+P: Explain the different types of errors that occur in numerical computations and how these errors affect the accuracy of computational results.
+--- Q5 [Group B] Attempt any EIGHT questions
+P: Define regression. Construct the cubic spline for the following data points.
+TABLE:
+  | X | 2 | 3 | 4
+  | Y | 4 | 9 | 16
+--- Q6 [Group B] Attempt any EIGHT questions
+P: Suppose a biologist is measuring the growth of a plant over time. The following height data (in cm) was recorded on different days:
+TABLE:
+  | Day ( X ) | 1 | 3 | 5 | 7
+  | Height ( Y ) | 5 | 9 | 15 | 23
+P: Estimate the height of the plant on day 4 using Lagrange’s interpolation.
+--- Q7 [Group B] Attempt any EIGHT questions
+P: Assume a cloud storage provider monitors data storage in TB and the corresponding number of backup failures per month as:
+TABLE:
+  | Storage (TB) | 50 | 70 | 90 | 110 | 130 | 150 | 170
+  | Backup failures | 2 | 5 | 7 | 10 | 14 | 17 | 22
+P: Fit a straight-line model to describe the relationship between storage size and backup failures.
+--- Q8 [Group B] Attempt any EIGHT questions
+P: Suppose a hydrologist is measuring the water level in a river at different time intervals to study the rate of rise. The data collected is given below:
+TABLE:
+  | Time (t in hours) | 1 | 2 | 3 | 4 | 5
+  | Water Level (H in m) | 2.0 | 3.5 | 5.0 | 6.2 | 7.5
+P: Construct the divided difference table for the water level data and estimate the river’s rate of rise (velocity) and acceleration at t = 2 hours.
+--- Q9 [Group B] Attempt any EIGHT questions
+P: Solve the following system of linear equations using the Jacobi iteration method.
+P: x − 8y + z = 1 7x + y − 2z = 4 x + 2y + 6z = 7
+--- Q10 [Group B] Attempt any EIGHT questions
+P: Explain the difference between an initial value problem and a boundary value problem. Describe how the shooting method can be used to solve a boundary value problem.
+--- Q11 [Group B] Attempt any EIGHT questions
+P: Find the approximate value of y when x = 0.2 for the differential equation dy/dx = x + y², given that y = 1 when x = 0, using the Runge-Kutta method of order 4 with a step size of h = 0.1.
+--- Q12 [Group B] Attempt any EIGHT questions
+P: Consider a metallic plate of size 48 cm × 48 cm. If the top and left sides are maintained at 100°C and the bottom and right sides at 25°C, find the steady-state temperatures of the interior points, assuming a grid size of 16 cm × 16 cm.
+====================================================================================================
+PAPER csc207 :: 2082 :: Tribhuvan University Institute of Science and Technology 2082
+--- Q1 [Group A] Attempt any TWO questions:
+P: Derive the secant method for solving non-linear equations and, using this method, solve 3x³ − x − 5 = 0 correct up to three decimal places.
+--- Q2 [Group A] Attempt any TWO questions:
+P: How does pivoting improve the accuracy of the solution? Explain how the Gauss elimination method differs from the Gauss-Jordan method. Solve the following system of linear equations using Gauss elimination with partial pivoting:
+P: x + 2y − z = 1 3x − y + 2z = 12 2x + y + 2z = 10
+--- Q3 [Group A] Attempt any TWO questions:
+P: What is numerical integration, and why is numerical integration used instead of analytical integration? Write an algorithm and a program to compute the integration using Simpson’s 1/3 rule.
+--- Q4 [Group B] Attempt any EIGHT questions
+P: Discuss the sources of errors in numerical calculations and explain how each type affects computational results.
+--- Q5 [Group B] Attempt any EIGHT questions
+P: How does regression differ from interpolation? Construct the cubic spline for the following data points.
+TABLE:
+  | X | 1 | 2 | 3
+  | Y | 2 | 3 | 5
+--- Q6 [Group B] Attempt any EIGHT questions
+P: A meteorologist is tracking the temperature at different times during the day to predict the temperature at a specific hour. The following temperature data (in °C) was recorded at different hours:
+TABLE:
+  | Time (t) (hrs) | 5 | 8 | 10 | 13
+  | Temperature ( T ) (°C) | 18 | 22 | 24 | 26
+P: Estimate the temperature at t = 9 using Lagrange’s interpolation.
+--- Q7 [Group B] Attempt any EIGHT questions
+P: A software project manager wants to study the relationship between the number of lines of code (LOC) written and the number of bugs reported during testing. The data from several modules is shown below.
+TABLE:
+  | Lines of Code (LOC) | 100 | 150 | 200 | 250 | 300
+  | Bugs Reported | 3 | 6 | 9 | 13 | 17
+P: Fit a straight line to model the relationship between LOC and bugs reported.
+--- Q8 [Group B] Attempt any EIGHT questions
+P: An observation records the displacement of a particle at different time intervals to study its motion. The data collected is given below.
+TABLE:
+  | Time (t in sec) | 2 | 2.5 | 3 | 3.5 | 4
+  | Displacement (s in m) | 3.00 | 5.10 | 5.90 | 6.50 | 7.40
+P: Construct the divided difference table for the displacement data and estimate the particle’s velocity and acceleration at t = 2.5 seconds.
+--- Q9 [Group B] Attempt any EIGHT questions
+P: Solve the following system of linear equations using the Jacobi iteration method.
+P: x − 8y + z = 1 7x + y − 2z = 4 x + 2y + 6z = 7
+--- Q10 [Group B] Attempt any EIGHT questions
+P: Explain how a boundary value problem differs from an initial value problem. Explain how the shooting method is used to solve a boundary value problem.
+--- Q11 [Group B] Attempt any EIGHT questions
+P: Find the approximate value of y when x = 0.4 for the differential equation dy/dx = x² + y, given that y = 2 when x = 0, using the Runge-Kutta method of order 4 with a step size of h = 0.2.
+--- Q12 [Group B] Attempt any EIGHT questions
+P: Consider a metallic plate of size 36 cm × 36 cm. If two of the sides are held at 50°C and the other two sides at 0°C, find the steady-state temperatures of the interior points, assuming a grid size of 12 cm × 12 cm.
+====================================================================================================
+PAPER csc207 :: 2081 :: Tribhuvan University Institute of Science and Technology 2081
+--- Q1 [Group A] Attempt any TWO questions:
+P: What are inherent errors? Derive the Newton Raphson method for solving non-linear equation and using this method solve
+P: \[x^2 - 5x + 6 = 0\]. Calculate upto 3 decimal places.
+--- Q2 [Group A] Attempt any TWO questions:
+P: What are the limitations of direct methods for solving a system of linear equations? How Gauss Seidel method differs from Jacobi iteration? Solve the following system of linear equation using Jacobi iteration method.
+P: 2x-7y-10z=-17
+P: 5x+y+3z=14
+P: x+10y+9z=7
+--- Q3 [Group A] Attempt any TWO questions:
+P: Write an algorithm and program to implement Lagrange interpolation method.
+--- Q4 [Group B] Attempt any EIGHT questions
+P: Consider the following data points estimate the f(0.6) using Newton's interpolation formula.
+TABLE:
+  | x | 0.1 | 0.2 | 0.3 | 0.4 | 0.5
+  | f(x) | 2.68 | 3.04 | 3.38 | 3.69 | 3.97
+--- Q5 [Group B] Attempt any EIGHT questions
+P: What is regression analysis? Fit a second order polynomial for the following data values.
+TABLE:
+  | x | 2 | 4 | 6 | 8 | 10
+  | y | 1.4 | 2.0 | 2.4 | 2.6 | 2.8
+--- Q6 [Group B] Attempt any EIGHT questions
+P: What is numerical differentiation? The table below gives the values of distance travelled by a vehicle at various time interval, estimate the velocity and acceleration at x = 4.
+TABLE:
+  | Time(x) | 1 | 2 | 4 | 8 | 10
+  | Distance(y) | 0 | 1 | 5 | 21 | 27
+--- Q7 [Group B] Attempt any EIGHT questions
+P: What is an application of numerical integration? Find the value of the integral \[ \int_1^2 \frac{e^x}{x} \, dx \] using Simpson's \( \frac{3}{8} \) rule with \( n = 6 \).
+--- Q8 [Group B] Attempt any EIGHT questions
+P: Solve the following system of linear equations using Gauss-Jordan elimination method.
+P: x+2y-3z=4
+P: 2x+4y-6z=8
+P: x-2y+5z=4
+--- Q9 [Group B] Attempt any EIGHT questions
+P: Given the data points below
+TABLE:
+  | X | 1.0 | 3.0 | 4.0
+  | f(x) | 1.5 | 4.5 | 9.0
+P: Find cubic spline which belongs to 1<=x<=3 and estimate f(2) using cubic splines.
+--- Q10 [Group B] Attempt any EIGHT questions
+P: What is differential equation? Differentiate between ODE and PDE with example.
+--- Q11 [Group B] Attempt any EIGHT questions
+P: Solve \(\frac{dy}{dx} = \frac{x}{y}, \quad y(0) = 1\), at \(x = 0.4\) using Runge–Kutta’s \(4^{\text{th}}\) order method.
+--- Q12 [Group B] Attempt any EIGHT questions
+P: Solve the Poisson equation \[ \frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} = -64xy, \quad 0 \leq x \leq 1,\; 0 \leq y \leq 1 \] with boundary conditions: \[ u(0, y) = 0,\quad u(x, 0) = 0,\quad u(1, y) = 150,\quad u(x, 1) = 150 \quad \text{and} \quad h = \frac{1}{3}. \]
+====================================================================================================
+PAPER csc207 :: 2080 :: Tribhuvan University Institute of Science and Technology 2080
+--- Q1 [Section A] Attempt any two questions.
+P: How secant methods differs from Newton Rhapson method? Derive the formula for Secant Method. Solve the equation Cosx + 2Sinx - x² = 0 using Secant method. Assume error precision as 0.01. Discuss the drawbacks of the Newton Rhapson method.
+--- Q2 [Section A] Attempt any two questions.
+P: Define the terms interpolation and extrapolation. Write down the algorithm and program for Newton's divided difference interpolation.
+--- Q3 [Section A] Attempt any two questions.
+P: How Gauss Jordan method differs from Gauss Elimination method? Solve the following system of equations using Gauss Jordan method. How can we use Gauss Jordan method to find the inverse of a matrix? Discuss.
+P: 2x - y + 4z = 15
+P: 2x + 3y - 2z = 4
+P: 3x + 2y - 4z = -4
+--- Q4 [Section B] Attempt any eight questions.
+P: Define the terms approximate errot and relative approximate error? Discuss the working of Half Interval method for finding the roots of non-linear equation.
+--- Q5 [Section B] Attempt any eight questions.
+P: Construct Newton's backward difference table for given data points and approximate the value of f(x) at x=45.
+TABLE:
+  | x | 10 | 20 | 30 | 40 | 50
+  | f(x) | 0.985 | 0.934 | 0.866 | 0.766 | 0.643
+--- Q6 [Section B] Attempt any eight questions.
+P: Fit the quadratic curve through the following data points and estimate the value of f(x) at x=2.
+TABLE:
+  | x | 1 | 3 | 4 | 5 | 6
+  | y | 2 | 7 | 8 | 7 | 5
+--- Q7 [Section B] Attempt any eight questions.
+P: Factorise the following matrix using Cholesky method.
+IMG: https://bucket.sraut.com.np/uploads/2023/10/mat.jpg
+--- Q8 [Section B] Attempt any eight questions.
+P: How can we calculate derivatives of discrete (tabulated) functions? Write down its algorithm.
+--- Q9 [Section B] Attempt any eight questions.
+P: Find the following integral using composite trapezoidal rule for using 2 segments (k=2) and 4 segments (k=4).
+P: 2 ∫ 4 (x³+2) dx
+--- Q10 [Section B] Attempt any eight questions.
+P: Approximate the solution of y'=3x², y(1)=1 using Taylor's series method using first four terms. Approximate the value of y(2).
+--- Q11 [Section B] Attempt any eight questions.
+P: Solve the Poisson's equation ∇²f = xy and f=2 on boundary by assuming square domain 0 ≤ x ≤ 3 and 0 ≤ y ≤ 3 and h=1.
+--- Q12 [Section B] Attempt any eight questions.
+P: Write down the program for solving ordinary differential equation using Heun's method.
+====================================================================================================
+PAPER csc207 :: 2079 :: Tribhuvan University Institute of Science and Technology 2079
+--- Q1 [Section A] Attempt any two questions.
+P: How secant method can approximate the root of a non-linear equation? Explain with necessary derivation. Estimate a real root of following equation using secant method. Assume error precisionn of 0.01.
+P: x 3 + 2x - cos(x) = 4
+--- Q2 [Section A] Attempt any two questions.
+P: How spline interpolation differs with the Langrage's interpolation? Estimate the value of f(0) and f(4) using cubic spline interpolation from the following data.
+TABLE:
+  | x | -1 | 1 | 2 | 3
+  | f(x) | -10 | -2 | 14 | 86
+--- Q3 [Section A] Attempt any two questions.
+P: What is pivoting? Why is it necessary? Write an algorithm and program to solve the set of n linear equations using Gaussian elimination method.
+--- Q4 [Section B] Attempt any eight questions.
+P: Calculate a real root of the following function using bisection method correct upto 3 significant figures.
+P: x 2 - e -x = 3
+--- Q5 [Section B] Attempt any eight questions.
+P: What is fixed point iteration method? How can it converge to the root of a non-linear equation? Also explain the diverging cases with suitable examples.
+--- Q6 [Section B] Attempt any eight questions.
+P: Write down the program for solving ordinary differential equation using Heun's method.
+--- Q7 [Section B] Attempt any eight questions.
+P: Fit the quadratic function for the data given below using least square method.
+TABLE:
+  | x | 1.0 | 1.5 | 2.0 | 2.5 | 3.0 | 3.5 | 4.0
+  | f(x) | 2.7 | 4 | 5.8 | 8.3 | 11.2 | 15 | 19
+--- Q8 [Section B] Attempt any eight questions.
+P: Estimate the integral value of following function from x =1.2 to 2.4 using Simpson's 1/3 rule.
+TABLE:
+  | x | 1.0 | 1.2 | 1.4 | 1.6 | 1.8 | 2.0 | 2.2 | 2.4 | 2.6
+  | f(x) | 1.53 | 2.25 | 3.18 | 4.32 | 5.67 | 7.23 | 8.98 | 10.94 | 13.08
+--- Q9 [Section B] Attempt any eight questions.
+P: What is Gaussian integration formula? Evaluate the following integration using Gaussian integration three ordinate formula
+P: 0 ∫ 1 Sinx/x dx
+--- Q10 [Section B] Attempt any eight questions.
+P: Solve the following set of equations using Gauss Siedal method.
+P: x + 2y + 3z = 4
+P: 6x + 4y + 5z = 16
+P: 5x + 2y + 3z = 12
+--- Q11 [Section B] Attempt any eight questions.
+P: Solve the following differential equation for 0 ≤ x ≤ 1 taking h=0.5 using Runge Kutta 4th order method.
+P: y'(x) + y = 3x with y(0)=2
+--- Q12 [Section B] Attempt any eight questions.
+P: Solve the Poisson's equation ∇ 2 f=3x 2 y over the square domain 0 ≤ x ≤ 3, 0 ≤ y ≤ 3 with f=0 on the boundary and h=1.
+====================================================================================================
+PAPER csc207 :: 2078 :: Tribhuvan University Institute of Science and Technology 2078
+--- Q1 [Section A] Attempt any TWO questions:
+P: How can Horner's rule be used to evaluate the f(x) and f(x) of a polynomial at a given point? Explain. Write an algorithm and program to calculate a real root of a polynomial using Horner's rule.
+--- Q2 [Section A] Attempt any TWO questions:
+P: Write matrix factorization? How can be used to solve a system of linear equations? Factorize the given matrix A and solve the system of equations Ax = b for given b using L and U matrices.
+P: A = \(\begin{bmatrix}1 & 2 & 3\\ 2 & 8 & 11\\ 3 & 22 & 36\end{bmatrix}\) and b = \(\begin{bmatrix}4\\ 12 \\28\end{bmatrix}\)
+--- Q3 [Section A] Attempt any TWO questions:
+P: What is a higher-order differential equation? How can you solve the higher-order differential equation? Explain. Solve the following differential equation for 1 ≤ x ≥ 2, taking h = 0.25
+P: \(\frac{d^2y}{dx^2} + 3\frac{dy}{dx} + 5y = 0\), width y(1) = 1 and y ' (1) = 2
+--- Q4 [Section B] Attempt any EIGHT questions:
+P: How the half-interval method can be estimate a root of a non-linear equation? Find a real root of the following equation using the half-interval method to correct up to two decimal places.
+P: x 2 - e -x - x = 1
+--- Q5 [Section B] Attempt any EIGHT questions:
+P: Calculate the real root of the given equation using fixed point iteration correct up to 3 significant figures.
+P: 2x 3 - 2x = 5
+--- Q6 [Section B] Attempt any EIGHT questions:
+P: What is Newton's interpolation? Obtain the divided difference table from the following data set and estimate the f(x) at x = 2 and x = 5.
+TABLE:
+  | x | 3.2 | 2.7 | 1.0 | 4.8 | 5.6
+  | f(x) | 22.0 | 17.8 | 14.2 | 38.3 | 51.7
+--- Q7 [Section B] Attempt any EIGHT questions:
+P: What is linear regression? Fit the linear function to the following data
+TABLE:
+  | x | 1.0 | 1.2 | 1.4 | 1.6 | 1.8 | 2.0 | 2.2 | 2.4
+  | f(x) | 2.0 | 2.6 | 3.9 | 6.0 | 9.3 | 15 | 20.6 | 30.4
+--- Q8 [Section B] Attempt any EIGHT questions:
+P: What are the problems with polynomial interpolation for a large number of data set? How such problems are addressed? Explain with an example.
+--- Q9 [Section B] Attempt any EIGHT questions:
+P: Evaluate the following integration using Romberg integration.
+P: \(\int_{0}^{1} \frac{sin^2 x}{x} dx\)
+--- Q10 [Section B] Attempt any EIGHT questions:
+P: Solve the following set of linear equations using the Gauss-Jordan method.
+P: x 2 + 2x 3 + 3x 4 = 9
+P: 7x 1 + 6x 2 + 5x 3 + 4x 4 = 33
+P: 8x 1 + 9x 2 + x 4 = 27
+P: 2x 1 + 5x 2 + 4x 3 + 3x 4 = 23
+--- Q11 [Section B] Attempt any EIGHT questions:
+P: Solve the following differential equation for 1 ≤ x ≤ 2, taking h = 0.25 using Heun's method.
+P: y ' (x) + x 2 y = 3x, with y(1) = 1
+--- Q12 [Section B] Attempt any EIGHT questions:
+P: Consider a metallic plate of size 90cm by 90cm. The two adjacent sides of the plate are maintained at a temperature of 100 0 C and the remaining two adjacent sides are held at 200 0 C. Calculate the steady-state temperature at interior points assuming a grid size of 30 cm by 30 cm.
+====================================================================================================
+PAPER csc207 :: 2077 :: Tribhuvan University Institute of Science and Technology 2077
+--- Q1 [Group A] Attempt any Two questions:(10 x 2 = 20)
+P: Derive the formula for Newton Raphson Method. Solve the equation \(x^2 + 4x - 9 = 0\) using Newton Raphson method. Assume error precision is 0.01. Discuss drawbacks of the Newton Raphson method.
+--- Q2 [Group A] Attempt any Two questions:(10 x 2 = 20)
+P: How interpolation differs from regression? Write down algorithm and program for Lagrange interpolation.
+--- Q3 [Group A] Attempt any Two questions:(10 x 2 = 20)
+P: Why partial pivoting is used with Naive Gauss Elimination method? Solve the following system of equations using Gauss Elimination method with partial pivoting? How Gauss Jordan method differs from Gauss elimination method?
+P: 2x + 2y - z = 6
+P: 4x + 2y + 3z = 4
+P: x + y + z = 0
+--- Q4 [Group B] Attempt any eight questions:(5 x 8 = 40)
+P: Define the terms true error and relative error? Use Horner' method to evaluate polynomial \(2x^3 - 3x^2 + 5x - 2\) at x = 3 and write down its algorithm.
+--- Q5 [Group B] Attempt any eight questions:(5 x 8 = 40)
+P: Construct Newton's forward difference table for the given data points and approximate the value of f(x) at x = 15.
+TABLE:
+  | x | 10 | 20 | 30 | 40 | 50
+  | F(x) | 0.173 | 0.342 | 0.5 | 0.643 | 0.766
+--- Q6 [Group B] Attempt any eight questions:(5 x 8 = 40)
+P: Fit the curve \(y = ae^{bx}\) through the following data points.
+TABLE:
+  | x | 1 | 2 | 3 | 4
+  | y | 1.65 | 2.70 | 4.50 | 7.35
+--- Q7 [Group B] Attempt any eight questions:(5 x 8 = 40)
+P: Discuss the Doolittle LU decomposition method for matrix factorization.
+--- Q8 [Group B] Attempt any eight questions:(5 x 8 = 40)
+P: Write down algorithm and program for the differentiating continuous function using three point formula.
+--- Q9 [Group B] Attempt any eight questions:(5 x 8 = 40)
+P: How Simpson's 1/3 rule differs from Trapezoidal rule? Drive the formula for Simson's 1/3 rule.
+--- Q10 [Group B] Attempt any eight questions:(5 x 8 = 40)
+P: Appropriate the solution of y' = 2x + y , y(0) = 1 using Euler's method with step size 0.1. Approximate the value of y(0.4).
+--- Q11 [Group B] Attempt any eight questions:(5 x 8 = 40)
+P: A plate of dimension 18cm x 18cm is subjected to temperatures as follows: left side at \(100^{0}c\), right side at \(200^{0}c\). Upper part at \(50^{0}c\), and lower at \(150^{0}c\). If square grid length of 6cm x 6cm is assumed, what will be the temperature at the interior nodes?
+--- Q12 [Group B] Attempt any eight questions:(5 x 8 = 40)
+P: How boundary value problems differs from initial value problems? Discuss shooting method for solving boundary value problem.
+====================================================================================================
+PAPER csc207 :: 2075 :: Tribhuvan University Institute of Science and Technology 2075
+--- Q1 [Group A] Attempt any Two questions: (10 x 2 = 20)
+P: What is non-linear equation? Derive the required expression to calculate the root of non-linear equation using secant method. Using this expression find a root of following equation.
+P: \(x^{2} + cos(x) - e^{-x} - 2 = 0\)
+--- Q2 [Group A] Attempt any Two questions: (10 x 2 = 20)
+P: What is matrix factorization? Factorize the given matrix A into LU using Doolittle algorithm and also solve Ax = b for given b using L and U matrices.
+P: A = \(\begin{bmatrix}2 & 4 & -4 & 0\\ 1 & 5 & -5 & -3\\ 2 & 3 & 1 & 3\\ 1 & 4 & -2 & 2\end{bmatrix}\) and b = \(\begin{bmatrix}12\\ 18\\ 8\\ 8\end{bmatrix}\)
+--- Q3 [Group A] Attempt any Two questions: (10 x 2 = 20)
+P: What is initial value problem and boundary value problem? Write an algorithm and program to solve the boundary value problem using shooting method.
+--- Q4 [Group B] Attempt any Eight questions:(5 x 8 = 40)
+P: Calculate a real negative root of following equation using Newton's method for polynomial.
+P: \(x^4 + 2x^3 + 3x^2 + 4x = 5\)
+--- Q5 [Group B] Attempt any Eight questions:(5 x 8 = 40)
+P: What is least squares approximation of fitting a function? How does it differ with polynomial interpolation? Explain with suitable example.
+--- Q6 [Group B] Attempt any Eight questions:(5 x 8 = 40)
+P: Find the lowest degree polynomial, which passes through the following points:
+TABLE:
+  | X | -2 | -1 | 1 | 2 | 3 | 4
+  | F(x) | -19 | 0 | 2 | -3 | -4 | 5
+P: Using this polynomial estimate f(x) at x = 0
+--- Q7 [Group B] Attempt any Eight questions:(5 x 8 = 40)
+P: The fit function of type y = a + bx for the following points using the least square method.
+TABLE:
+  | X | -1 | 1.2 | 2 | 2.7 | 3.6 | 4
+  | F(x) | 1 | 20 | 27 | 33 | 41 | 45
+--- Q8 [Group B] Attempt any Eight questions:(5 x 8 = 40)
+P: Calculate the integral value of the function given below from x = 1.8 to x = 3.4 using Simpson's 1/3 rule.
+TABLE:
+  | X | 1.8 | 2.0 | 2.2 | 2.4 | 2.6 | 2.8 | 3.0 | 3.4
+  | F(x) | 0.003 | 0.778 | 1.632 | 2.566 | 3.579 | 4.672 | 7.097 | 8.429
+--- Q9 [Group B] Attempt any Eight questions:(5 x 8 = 40)
+P: Evaluate the following integration using Romberg integration.
+P: \(\int_{0}^{1} \frac{sinx}{x} dx\)
+--- Q10 [Group B] Attempt any Eight questions:(5 x 8 = 40)
+P: Solve the following set of equations using Gauss Seidel method.
+P: x + 2y + 3z = 4
+P: 6x - 4y + 5z = 10
+P: 5x + 2y + 2z = 25
+--- Q11 [Group B] Attempt any Eight questions:(5 x 8 = 40)
+P: From the following differential equation estimate y(1) using RK 4 th order method.
+P: \(\frac{dy}{dx} + 2x^2y = 4 \enspace with \enspace y(0) = 1\)
+P: [Take h = 0.5]
+--- Q12 [Group B] Attempt any Eight questions:(5 x 8 = 40)
+P: Solve the Poison's equation over the square domain 0 ≤ x ≤ 1.5, 0 ≤ y ≤ 1.5 with f = 0 on the boundary and h = 0.5.

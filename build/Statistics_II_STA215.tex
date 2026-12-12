@@ -1,0 +1,1419 @@
+
+\documentclass[11pt,a4paper]{article}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{Gelasio}[Path=../assets/fonts/,Extension=.ttf,UprightFont=Gelasio-Regular,BoldFont=Gelasio-Bold,ItalicFont=Gelasio-Italic,BoldItalicFont=Gelasio-BoldItalic]
+\setmathfont{STIX Two Math}
+\usepackage[a4paper,left=18mm,right=18mm,top=20mm,bottom=22mm]{geometry}
+\usepackage{xcolor}
+\usepackage{soul}
+\definecolor{tagyellow}{HTML}{FFF2A8}
+\sethlcolor{tagyellow}
+\definecolor{footgray}{HTML}{595959}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=black,urlcolor=black,pdfstartview={},
+  pdftitle={B.Sc. CSIT III Semester - Question Bank},
+  pdfauthor={Diwash Acharya},
+  pdfsubject={Tribhuvan University, B.Sc. CSIT third semester past questions}}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage{adjustbox}
+\usepackage{fontawesome5}
+\usepackage{newunicodechar}
+\newunicodechar{≤}{\ensuremath{\leq}}
+\newunicodechar{≥}{\ensuremath{\geq}}
+\newunicodechar{−}{\ensuremath{-}}
+\newunicodechar{×}{\ensuremath{\times}}
+\newunicodechar{±}{\ensuremath{\pm}}
+\newunicodechar{°}{\ensuremath{^\circ}}
+\newunicodechar{Σ}{\ensuremath{\Sigma}}
+\newunicodechar{∑}{\ensuremath{\sumop}}
+\newunicodechar{α}{\ensuremath{\alpha}}
+\newunicodechar{∫}{\ensuremath{\intop}}
+\newunicodechar{∇}{\ensuremath{\nabla}}
+\newunicodechar{²}{\ensuremath{^{2}}}
+\newunicodechar{³}{\ensuremath{^{3}}}
+\newunicodechar{₁}{\ensuremath{_{1}}}
+\newunicodechar{₂}{\ensuremath{_{2}}}
+\newunicodechar{₃}{\ensuremath{_{3}}}
+\newunicodechar{₄}{\ensuremath{_{4}}}
+\newunicodechar{’}{'}
+\newunicodechar{–}{--}
+\pagestyle{fancy}
+\fancyhf{}
+\newcommand{\footlabel}{B.Sc. CSIT III Semester, TU}
+\newcommand{\setfooter}[1]{\gdef\footlabel{#1}}
+\fancyfoot[L]{\fontsize{8.5}{10}\selectfont\color{footgray}\footlabel}
+\fancyfoot[R]{\fontsize{8.5}{10}\selectfont\color{footgray}Page \thepage\ of \pageref{LastPage}}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\newcommand{\qtag}[1]{{\fontsize{9}{10.8}\selectfont\bfseries\hl{#1}}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\fontsize{10.5}{14.2}\selectfont
+
+\clearpage
+\hypertarget{s-stat-ii}{}
+\label{s-stat-ii}
+\hypertarget{p1-stat-ii}{}
+\label{p1-stat-ii}
+\pdfbookmark[0]{Statistics II (STA215)}{s-stat-ii}
+\pdfbookmark[1]{Part 1: Question Pattern Guide}{p1-stat-ii}
+\setfooter{Statistics II (STA215) --- B.Sc. CSIT III Semester, TU}
+\begin{center}
+{\fontsize{17}{21}\selectfont Statistics II (STA215)}\\[3pt]
+{\fontsize{11}{14}\selectfont Question Pattern Guide, BSc CSIT, 3rd Semester, TU}
+\end{center}
+\vspace{4pt}
+Based on 10 papers: 2075, 2077, 2078, 2079, 2080, 2081, 2082, 2083, and the model sets. 2076 and 2074 are not available at the source.\par
+\vspace{3pt}
+Group A questions carry 10 marks each and Group B questions 5 each (Computer Architecture 2075 Paper 2 uses 6). Marks below are the marks \emph{set} in the paper, which average about 74 per paper, while a student answers 60. Where one question covers two or more units, its marks are split equally.
+\par\vspace{6pt}
+{\fontsize{12.5}{15}\selectfont\bfseries Section 1: Repeated Questions (Chapter-wise)}
+\par\vspace{4pt}
+Chapters are listed from most to least frequent. Topics inside each chapter are also listed most frequent first.\par
+\vspace{4pt}
+{\fontsize{11}{13}\selectfont\bfseries Chapter summary}\par
+\vspace{2pt}
+\begin{center}\fontsize{9}{11}\selectfont
+\begin{tabularx}{\linewidth}{@{}r >{\raggedright\arraybackslash}X c c r@{}}
+\toprule
+\textbf{Rank} & \textbf{Chapter} & \textbf{Papers} & \textbf{Avg marks} & \textbf{Share}\\
+ & & \textbf{appeared in} & \textbf{per paper} & \\
+\midrule
+1 & Unit 4: Multiple Correlation and Regression & 10 of 10 & 14.7 & 19.7\%\\
+2 & Unit 5: Design of Experiment & 10 of 10 & 13.8 & 18.5\%\\
+3 & Unit 3: Non Parametric Test & 10 of 10 & 13.2 & 17.7\%\\
+4 & Unit 2: Testing of Hypothesis & 10 of 10 & 13 & 17.4\%\\
+5 & Unit 1: Sampling Distribution and Estimation & 10 of 10 & 12.2 & 16.4\%\\
+6 & Unit 6: Stochastic Process & 10 of 10 & 7.7 & 10.3\%\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\vspace{5pt}
+\vspace{2pt}
+{\fontsize{11.5}{14}\selectfont\bfseries 1. Unit 4: Multiple Correlation and Regression}\par
+{\itshape\fontsize{9.5}{12}\selectfont Average: 14.7 marks per paper}\par
+\vspace{1pt}
+\begin{center}\fontsize{9}{11}\selectfont
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X p{0.42\linewidth} r@{}}
+\toprule
+\textbf{Topic} & \textbf{Years asked} & \textbf{Usual marks}\\
+\midrule
+Coefficient of Determination & 2075, 2077, 2080, 2081, 2082, 2083, Model Set I, Model Set II & 5 to 10\\
+Multiple Linear Regression & 2075, 2077, 2078, 2079, 2080, 2081, Model Set I, Model Set II & 5 to 10\\
+Regression ANOVA and Model Significance & 2079, 2080, 2082 & 5 to 10\\
+Partial and Multiple Correlation & 2079, 2081 & 5\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\vspace{2pt}
+{\fontsize{11.5}{14}\selectfont\bfseries 2. Unit 5: Design of Experiment}\par
+{\itshape\fontsize{9.5}{12}\selectfont Average: 13.8 marks per paper}\par
+\vspace{1pt}
+\begin{center}\fontsize{9}{11}\selectfont
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X p{0.42\linewidth} r@{}}
+\toprule
+\textbf{Topic} & \textbf{Years asked} & \textbf{Usual marks}\\
+\midrule
+ANOVA Table and Analysis & 2075, 2078, 2080, 2081, 2083, Model Set I, Model Set II & 5 to 10\\
+Latin Square Design & 2075, 2077, 2080, 2081 & 5 to 10\\
+Design of Experiments & 2079, 2083 & 5 to 10\\
+Randomized Block Design & 2075, 2082 & 5\\
+Estimation of Missing Value & Model Set II & 10\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\vspace{2pt}
+{\fontsize{11.5}{14}\selectfont\bfseries 3. Unit 3: Non Parametric Test}\par
+{\itshape\fontsize{9.5}{12}\selectfont Average: 13.2 marks per paper}\par
+\vspace{1pt}
+\begin{center}\fontsize{9}{11}\selectfont
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X p{0.42\linewidth} r@{}}
+\toprule
+\textbf{Topic} & \textbf{Years asked} & \textbf{Usual marks}\\
+\midrule
+Chi-Square Test & 2075, 2077, 2078, 2079, 2080, 2081, 2082, 2083, Model Set I & 5\\
+Parametric versus Non-Parametric Tests & 2075, 2078, 2079, 2080, 2082, 2083, Model Set II & 5\\
+Run Test & 2075, 2079, Model Set I & 5 to 10\\
+Kruskal-Wallis Test & 2080, 2082 & 10\\
+Mann-Whitney U Test & 2077, 2078 & 5\\
+Cochran's Q Test & Model Set II & 5\\
+Kolmogorov-Smirnov Test & Model Set II & 5\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\vspace{2pt}
+{\fontsize{11.5}{14}\selectfont\bfseries 4. Unit 2: Testing of Hypothesis}\par
+{\itshape\fontsize{9.5}{12}\selectfont Average: 13 marks per paper}\par
+\vspace{1pt}
+\begin{center}\fontsize{9}{11}\selectfont
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X p{0.42\linewidth} r@{}}
+\toprule
+\textbf{Topic} & \textbf{Years asked} & \textbf{Usual marks}\\
+\midrule
+Test for Two Means & 2077, 2078, 2081, 2082, 2083, Model Set II & 5 to 10\\
+Hypothesis Testing Concepts & 2075, 2077, 2078, Model Set II & 5 to 10\\
+Test for Two Proportions & 2078, 2079, Model Set I & 5\\
+Type I and Type II Errors & 2079, 2080, 2082 & 5 to 10\\
+One-Sample Test for Mean & 2082, 2083 & 5 to 10\\
+Test for Single Proportion & 2081 & 5\\
+Test of Equality of Two Variances & 2077 & 5\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\vspace{2pt}
+{\fontsize{11.5}{14}\selectfont\bfseries 5. Unit 1: Sampling Distribution and Estimation}\par
+{\itshape\fontsize{9.5}{12}\selectfont Average: 12.2 marks per paper}\par
+\vspace{1pt}
+\begin{center}\fontsize{9}{11}\selectfont
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X p{0.42\linewidth} r@{}}
+\toprule
+\textbf{Topic} & \textbf{Years asked} & \textbf{Usual marks}\\
+\midrule
+Determination of Sample Size & 2075, 2077, 2078, 2080, 2081, 2083, Model Set I & 5 to 10\\
+Confidence Interval for Proportion & 2077, 2078, 2081, 2082, 2083, Model Set II & 5\\
+Confidence Interval for Mean & 2075, 2077, 2079, 2082, 2083 & 5\\
+Central Limit Theorem & 2078, 2080, 2082, 2083 & 5 to 10\\
+Estimation and Good Estimators & 2079 & 5\\
+Measurement Scales & Model Set I & 5\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\vspace{2pt}
+{\fontsize{11.5}{14}\selectfont\bfseries 6. Unit 6: Stochastic Process}\par
+{\itshape\fontsize{9.5}{12}\selectfont Average: 7.7 marks per paper}\par
+\vspace{1pt}
+\begin{center}\fontsize{9}{11}\selectfont
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X p{0.42\linewidth} r@{}}
+\toprule
+\textbf{Topic} & \textbf{Years asked} & \textbf{Usual marks}\\
+\midrule
+Queuing Theory & 2075, 2079, 2080, 2081, Model Set I, Model Set II & 5\\
+Markov Chains & 2077, 2078, 2079, 2082, 2083 & 5\\
+Stochastic Process Concepts & 2080, Model Set I & 5\\
+Binomial and Poisson Processes & Model Set II & 5\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\vspace{8pt}
+{\fontsize{11.5}{14}\selectfont\bfseries Recent trend: the three latest papers}\par
+\vspace{2pt}
+Assigned marks per unit in 2083, 2082, 2081. Each column adds to 75 printed marks.\par
+\vspace{2pt}
+\begin{center}\fontsize{9}{11}\selectfont
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X r r r r@{}}
+\toprule
+\textbf{Unit} & \textbf{2083} & \textbf{2082} & \textbf{2081} & \textbf{Average}\\
+\midrule
+Unit 1: Sampling Distribution and Estimation & 17.5 & 15 & 10 & 14.2\\
+Unit 2: Testing of Hypothesis & 15 & 17.5 & 20 & 17.5\\
+Unit 3: Non Parametric Test & 7.5 & 17.5 & 5 & 10\\
+Unit 4: Multiple Correlation and Regression & 10 & 15 & 20 & 15\\
+Unit 5: Design of Experiment & 20 & 5 & 15 & 13.3\\
+Unit 6: Stochastic Process & 5 & 5 & 5 & 5\\
+\midrule
+\textbf{Total} & \textbf{75} & \textbf{75} & \textbf{75} & \\
+\bottomrule
+\end{tabularx}
+\end{center}
+\clearpage
+{\fontsize{12.5}{15}\selectfont\bfseries Section 2: Rarely Asked Topics That Could Appear}
+\par\vspace{3pt}
+These topics are in the syllabus but have been asked only once or twice. If a paper avoids the obvious repeats, these are the next most likely sources. They are ordered by recency and syllabus weight.\par
+\vspace{3pt}
+\noindent\emph{Disclaimer:} The ranking, rarity labels and combined questions in this guide are estimates built only from the papers listed at the start of this guide. They are not predictions and do not guarantee that any question will appear in the examination.\par
+\vspace{4pt}
+{\fontsize{11}{13}\selectfont\bfseries High importance}\par
+\vspace{1pt}
+\begin{center}\fontsize{8.8}{10.6}\selectfont
+\begin{tabularx}{\linewidth}{@{}r l >{\raggedright\arraybackslash}p{0.34\linewidth} >{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{No.} & \textbf{Chapter} & \textbf{Topic} & \textbf{Why it could be asked}\\
+\midrule
+1 & Unit 2 & One-Sample Test for Mean & Asked twice, most recently in 2083; the unit has 8 syllabus hours.\\
+2 & Unit 5 & Design of Experiments & Asked twice, most recently in 2083; the unit has 10 syllabus hours.\\
+3 & Unit 3 & Kruskal-Wallis Test & Asked twice, most recently in 2082; the unit has 8 syllabus hours.\\
+4 & Unit 5 & Randomized Block Design & Asked twice, most recently in 2082; the unit has 10 syllabus hours.\\
+5 & Unit 2 & Test for Single Proportion & Asked once, in 2081; the unit has 8 syllabus hours.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\vspace{4pt}
+{\fontsize{11}{13}\selectfont\bfseries Medium importance}\par
+\vspace{1pt}
+\begin{center}\fontsize{8.8}{10.6}\selectfont
+\begin{tabularx}{\linewidth}{@{}r l >{\raggedright\arraybackslash}p{0.34\linewidth} >{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{No.} & \textbf{Chapter} & \textbf{Topic} & \textbf{Why it could be asked}\\
+\midrule
+6 & Unit 4 & Partial and Multiple Correlation & Asked twice, most recently in 2081; the unit has 6 syllabus hours.\\
+7 & Unit 6 & Stochastic Process Concepts & Asked twice, most recently in 2080; the unit has 9 syllabus hours.\\
+8 & Unit 1 & Estimation and Good Estimators & Asked once, in 2079; the unit has 6 syllabus hours.\\
+9 & Unit 3 & Mann-Whitney U Test & Asked twice, most recently in 2078; the unit has 8 syllabus hours.\\
+10 & Unit 2 & Test of Equality of Two Variances & Asked once, in 2077; the unit has 8 syllabus hours.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\vspace{4pt}
+{\fontsize{11}{13}\selectfont\bfseries Lower importance}\par
+\vspace{1pt}
+\begin{center}\fontsize{8.8}{10.6}\selectfont
+\begin{tabularx}{\linewidth}{@{}r l >{\raggedright\arraybackslash}p{0.34\linewidth} >{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{No.} & \textbf{Chapter} & \textbf{Topic} & \textbf{Why it could be asked}\\
+\midrule
+11 & Unit 1 & Measurement Scales & Appears only in the model set so far; it is in the syllabus and has not yet appeared in a real paper.\\
+12 & Unit 3 & Cochran's Q Test & Appears only in the model set so far; it is in the syllabus and has not yet appeared in a real paper.\\
+13 & Unit 3 & Kolmogorov-Smirnov Test & Appears only in the model set so far; it is in the syllabus and has not yet appeared in a real paper.\\
+14 & Unit 5 & Estimation of Missing Value & Appears only in the model set so far; it is in the syllabus and has not yet appeared in a real paper.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\vspace{4pt}
+\vspace{2pt}
+{\fontsize{11.5}{14}\selectfont\bfseries Possible combined questions}\par
+\vspace{1pt}
+\begin{center}\fontsize{9}{11}\selectfont
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X l@{}}
+\toprule
+\textbf{Combination} & \textbf{Chapters involved}\\
+\midrule
+Parametric versus Non-Parametric Tests with Multiple Linear Regression with Stochastic Process Concepts & Units 3, 4 and 6\\
+Determination of Sample Size with Parametric versus Non-Parametric Tests & Units 1 and 3\\
+Test of Equality of Two Variances with Coefficient of Determination & Units 2 and 4\\
+Parametric versus Non-Parametric Tests with Determination of Sample Size & Units 3 and 1\\
+Parametric versus Non-Parametric Tests with Type I and Type II Errors & Units 3 and 2\\
+Parametric versus Non-Parametric Tests with Randomized Block Design & Units 3 and 5\\
+Partial and Multiple Correlation with Estimation and Good Estimators & Units 4 and 1\\
+ANOVA with Multiple regression & Units 5 and 4\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\clearpage
+\hypertarget{p2-stat-ii}{}
+\label{p2-stat-ii}
+\pdfbookmark[1]{Part 2: Chapter-wise Past Questions}{p2-stat-ii}
+{\fontsize{14}{17}\selectfont\bfseries Part 2: Chapter-wise Past Questions}\par
+\vspace{2pt}
+Questions are grouped by official syllabus unit, oldest first. Repeats across years are kept; identical lines from one paper are not. A question spanning two units is printed in both with the marks split equally.\par
+\clearpage
+\clearpage
+\hypertarget{u-stat-ii-1}{}
+\label{u-stat-ii-1}
+\pdfbookmark[2]{Unit 1: Sampling Distribution and Estimation}{u-stat-ii-1}
+{\fontsize{14}{17}\selectfont\bfseries Unit 1: Sampling Distribution and Estimation (6 Hrs.)}\par
+\vspace{4pt}
+\begin{enumerate}[leftmargin=*,itemsep=5pt,topsep=2pt,label=\arabic*.]
+\item Determine the minimum sample size required so that the sample estimate lies within 10\% of the true value 95\% level of confidence. when coefficient of variation is 60\%
+\qtag{(2075, 5 marks)}
+\item A manufacturer of computer paper has a production process that operates continuously throughout an entire production shift. The paper is expected to have an average length of 11 inches and standard deviation is known to be 0.01 inch. Suppose random sample of 100 sheets is selected and the average paper length is found to be 10.68 inches. Set up 95\% and 90\% confidence interval estimate of the population average paper length.
+\qtag{(2075, 5 marks)}
+\item Describe the concept of sampling distribution of mean with reference to the population data (20, 21, 22 \& 23) of size 4. In order to explain this, perform simple random sampling with replacement taking all possible samples with sample size n = 2. While describing the sampling distribution following issues will be covered.
+\begin{enumerate}[label=(\roman*),leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item population mean \& population variance, and its distribution
+\item Sample mean \& sample variance, and its distribution
+\item Comparison of population mean and sample mean; population variance and sample variance; population distribution and sampling distribution based on the given data.
+\item Standard error of mean
+\item Final comments based on your result
+\end{enumerate}
+\qtag{(2077, 10 marks)}
+\item A study of 1000 computer engineers conducted by their professional organization reported that 300 stated that their firms' greatest concern was to uplift the professional quality of work. In order to conduct a follow up study to estimate the population proportion of computer engineers to fulfill their greatest concern within \ensuremath{\pm}0.01 with 99\% confidence interval, how many computer engineers would be required to be surveyed?
+\qtag{(2077, 5 marks)}
+\item A machine produce metal rods used in an automobile suspension system. A random sample of 6 rods is selected and diameter is measured. The measuring data( in millimeters) are as follows. Assuming that the sample drawn from the normally distributed population.
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+8.24 & 8.26 & 8.20 & 8.28 & 8.21 & 8.23\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+Find 95\% two sided confidence interval on the mean rod diameter, and interpret the result with reference to the given problem.
+\qtag{(2077, 5 marks)}
+\item Explain the sample distribution of mean with reference to some numerical example. Illustrate the practical implications of the Central Limit Theorem (CLT) in inferential statistics.
+\qtag{(2078, 10 marks)}
+\item A survey was conducted among 70 students studying B.Sc. CSIT in some colleges randomly. Among them, 50 students secured more than 80\% marks in statistics. Compute 99\% and 95\% confidence intervals for the population proportion of students who secured more than 80\% marks in subject statistics, and comment on the results.
+\qtag{(2078, 5 marks)}
+\item Write short notes on the following:
+\begin{enumerate}[label=(\roman*),leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item The rationale of using the non-parametric statistical test
+\item Estimation of minimum size for the given proportion
+\end{enumerate}
+\qtag{(2078, 5 marks --- shared with Unit 3: 2.5 marks each)}
+\item An effort to estimate the mean amount per customer for dinner at a major Atlanta restaurant, data were collected for a sample of 49 customers and sample mean is found at \$24.80. Assume population standard deviation is \$5.
+a. Compute standard error of mean.
+b. Find 95\% confidence interval estimate for the population mean.
+\qtag{(2079, 5 marks)}
+\item Write short notes on the following.
+i. Partial and multiple correlation coefficient.
+ii. Properties of good estimator.
+\qtag{(2079, 5 marks --- shared with Unit 4: 2.5 marks each)}
+\item What do you understand by estimation? If we want to determine average mechanical aptitude of a large group of workers, how large a random sample is needed to be able to assert with probability 0.95 that the sample mean will not differ from the true mean by more than 2.0 points? Assume that population standard deviation is 30.
+\qtag{(2080, 5 marks)}
+\item Define Central limit theorem. The life of a certain brand of an electric bulb may be considered a random variable with mean 1350 hours and standard deviation 55o hours. Using central limit theorem, find the probability that the average life time of 100 bulbs exceeds 1440 hours.
+\qtag{(2080, 5 marks)}
+\item Define confidence level in estimation. A quality control inspector collected a random sample of 400 tubes of toothpaste from the production line and found that 20 of the tubes had leaks from the tail end. Construct 96\% confidence interval for the percentage of all the toothpaste tubes that had leakage and interpret the result.
+\qtag{(2081, 5 marks)}
+\item Write short note on: a) Central limit theorem. b) Determination of required sample size to estimate population proportion.
+\qtag{(2081, 5 marks)}
+\item A population consists of the four number 4, 7, 10 and 11. (i) Write down all possible samples of size 2 which can be drawn without replacement from this population. (ii) Find the mean of sampling distribution of means and show that it is equal to the population mean. (iii) Find the variance of sampling distribution of means. (iv) Find the standard error of sample mean.
+\qtag{(2082, 5 marks)}
+\item Diet X runs a number of weight reduction centers within a large town in the north east of Nepal. From the historical data it was found that the weight of the participants is normally distributed with mean 76 kg and standard deviation 5.2 kg. Calculate the probability that the average sample weight is greater than 78 when 25 participants are randomly selected for the sample.
+\qtag{(2082, 5 marks)}
+\item Define point and interval estimation. A sample poll of 1000 voters chosen at random from all voters in a given district indicated that 58\% of them were in favor of a particular candidate. (i) Compute standard error of sample proportion of voters who are in favor of the candidate. (ii) Find 99\% confidence limits for the proportion of all the voters in favor this candidate.
+\qtag{(2082, 5 marks)}
+\item A population consists of the four numbers 3, 7, 10 and 12. (i) Write down all possible samples of size 2 which can be drawn without replacement from this population. (ii) Find the mean of the sampling distribution of sample means and also show that it is equal to the population mean. (iii) Find the standard error of the sample mean.
+\qtag{(2083, 5 marks)}
+\item Define confidence level in estimation. A random sample of 200 items is taken from a large batch of articles. The sample contains 12 defective items. Set up 98\% confidence limits for the proportion of defective items in the batch.
+\qtag{(2083, 5 marks)}
+\item Define the central limit theorem. Suppose that the population of the gripping strengths of industrial workers is known to have a mean of 112 and standard deviation 11. For a random sample of 80 workers, what is the probability that the sample mean gripping strength will be greater than 114?
+\qtag{(2083, 5 marks)}
+\item Write short notes on: a) Importance of statistics in the Information Technology field b) Difference between parametric and non-parametric tests
+\qtag{(2083, 5 marks --- shared with Unit 3: 2.5 marks each)}
+\item A sample size 100 produces the sample mean 16. Assuming population standard deviation 3, compute 99\% confidence level for population.
+\qtag{(Model Set I, 5 marks)}
+\item What is measurement of scale? Describe the various type of scale.
+\qtag{(Model Set I, 5 marks)}
+\item In random sample of 200 chips from a large consignment, 29 items were found to be defective, find the 95\% confidence limits for the percentage of defective chips in the consignments.
+\qtag{(Model Set II, 5 marks)}
+\end{enumerate}
+\clearpage
+\hypertarget{u-stat-ii-2}{}
+\label{u-stat-ii-2}
+\pdfbookmark[2]{Unit 2: Testing of Hypothesis}{u-stat-ii-2}
+{\fontsize{14}{17}\selectfont\bfseries Unit 2: Testing of Hypothesis (8 Hrs.)}\par
+\vspace{4pt}
+\begin{enumerate}[leftmargin=*,itemsep=5pt,topsep=2pt,label=\arabic*.]
+\item What do you mean by hypothesis? Describe null and alternative hypothesis. A company claims that its light bulbs are superior to those of the competitor on the basis of study which showed that a sample of 40 of its bulbs had an average life time 628 hours of continuous use with a standard deviation of 27 hours. While sample of 30 bulbs made by the competitor had an average life time 619 hours of continuous use with a standard deviation of 25 hours. Test at 5\% level of significance, whether this claim is justified.
+\qtag{(2075, 10 marks)}
+\item A dealer of a DELL company located at New Road claimed that the average lifetime of a multimedia projector produced by Dell Company is greater than 60,000 hours with standard deviation of 6000 hours. In order to test his claim, sample of 100 DELL projectors are taken and the average life time was monitored and it was found to be 55,000 hours. Test the claim of the dealer at 5\% level of significance.
+\qtag{(2077, 5 marks)}
+\item Based on the following information, performed the following:
+\begin{enumerate}[label=(\roman*),leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item Test whether two mean are significance different (\ensuremath{\alpha} = 5\%) using independent t-test.
+\item Compare 95\% confidence interval estimation for the difference of mean.
+\item Show the linkage between testing of hypothesis and confidence interval estimation in this problem.
+\end{enumerate}
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+ & Group I & Group B\\
+\midrule
+Sample mean & 10 & 15\\
+Sample Standard Deviation & 3 & 5\\
+Sample Size & 49 & 64\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+\qtag{(2077, 5 marks)}
+\item Write shorts notes on the following:
+\begin{enumerate}[label=(\roman*),leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item Test of equality of two variances
+\item Adjusted \ensuremath{R^{2}}
+\end{enumerate}
+\qtag{(2077, 5 marks --- shared with Unit 4: 2.5 marks each)}
+\item The following are the details of working hours in the classroom per week of male and female faculty working in the area of Computer Science and Information Technology at Tribhuvan University.
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+ & Male Faculty & Female Faculty\\
+\midrule
+Sample Size & 60 & 30\\
+Average working hours per week & 12 & 9\\
+The standard deviation of a working hour per week & 4 & 3\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+Apply independent t-test to examine the average working hour in the classroom per week is significantly different between male and female faculty, at 1\% level of significance. State also null and alternative hypotheses appropriately.
+\qtag{(2078, 5 marks)}
+\item In location 1, there are 250 corona-positive cases out of 460 persons, and in location 2, 250 positive cases were reported out of 650 persons. Can it be concluded that the proportion of corona-positive cases is higher in location 1 compared to location 2? Test at a 10\% level of significance.
+\qtag{(2078, 5 marks)}
+\item Previous literature has reported that the average age of Bsc.CSIT enrolling students in Tribhuvan University is 22 years. A researcher has doubts about this information and he feels that the average age is less than 22 years. In order ti examine this, the following sample data were collected randomly from the enrolling students of CSIT.
+\begin{center}\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrrrrrrrrrr@{}}
+\toprule
+Age in years & 20 & 19 & 22 & 23 & 19 & 20 & 21 & 20 & 19 & 20\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+Set up null and alternative hypotheses and test whether the researcher's doubt will be justified. Use 5\% level of significance. Assume that the parent population from which samples are drawn is normally distributed.
+\qtag{(2078, 5 marks)}
+\item Define Type I and Type II error in testing of hypothesis. A psychologist wishes to verify that a certain drug increases the reaction time to given stimulus. The following reaction times (in tenth of seconds) were recorded before and after injection of the drug for each of four subjects:
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Subject & 1 & 2 & 3 & 4 & \\
+Reaction Time & Before & 7 & 2 & 12 & 12\\
+After & 13 & 3 & 18 & 13 & \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+Test at 5\% level of significance to determine whether the drug significantly increases the reaction time.
+\qtag{(2079, 10 marks)}
+\item It is claimed that Samsung and Redmi mobiles are equally popular in Kathmandu. A random sample of 500 people from Kathmandu showed 300 have Samsung mobile. Test the claim at 5\% level of significance.
+\qtag{(2079, 5 marks)}
+\item Define type I and type II error in testing of hypothesis. It is claimed that Samsung and Huwaei mobiles are equally popular in Kathmandu. A random sample of 600 people from Kathmandu showed 350 have Samsung mobile. Test the claim at 5\% level of significance.
+\qtag{(2080, 5 marks)}
+\item Explain, stating clearly the assumptions involved in the t-test for testing the significance of difference between two sample means. Measurements of the left-and-right-hand gripping strengths of 8 left-handed writers are recorded:
+\begin{center}\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+Person & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8\\
+Left hand & 112 & 131 & 142 & 90 & 125 & 130 & 95 & 90\\
+Right hand & 104 & 136 & 135 & 86 & 132 & 120 & 86 & 85\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+Do the data provide strong evidence that the people who write with left hand have greater gripping strength in the left hand than they do in the right hand? Use \ensuremath{\alpha}=0.05.
+\qtag{(2081, 10 marks)}
+\item The mean drying time of a brand of spray paint is known to be 122 seconds. The research division of the company that produces this paint contemplates that adding a new chemical ingredient to the paint accelerate the drying process. To investigate this conjecture, the paint with the chemical additions is sprayed on 50 surfaces and the drying time is recorded. The mean and standard deviation of drying time computed from these recorded are found as 116 seconds and 16.8 seconds respectively. Do these data provide strong evidence that the mean drying time is reduced by the addition of the new chemical? Use 5\% level of significance. Also find p-value.
+\qtag{(2081, 5 marks)}
+\item Discuss the concept of level of significance in hypothesis testing. A manufacturer of laptop provides a particular model in one of three colors. Of the first 100 laptops sold, it is noted that 80 were the first color. Can you conclude that more than two third of all the customers have a preference for the first color? Use 5\% level of significance.
+\qtag{(2081, 5 marks)}
+\item Differentiate between Z-test at t –test. Industrial wastes, sewage dumped into our rivers, streams absorb oxygen and thereby reduce the amount of dissolved oxygen available for fish and other forms of aquatic life. One state agency requires a minimum of 8 parts per million (ppm) of dissolved oxygen in order for the oxygen content to be sufficient to support aquatic life. Eight water specimens taken from a river at a specification location during the low-water season gave the readings 4.5, 5.1, 4.8, 4.9, 5.1, 4.9, 5.0 and 4.7 ppm of dissolved oxygen. Do the data provide sufficient evidence to indicate that the dissolved oxygen content is less than 5ppm? Use 5\% level of significance.
+\qtag{(2082, 10 marks)}
+\item In study of 200 subjects with acute ankle sprains were tested to compare two treatment methods, one (called Treatment) with oxygen at 1.2 atmosphere absolute pressure and the other (called Control) with air at 1.9 atmosphere absolute pressure in hyperbaric chamber. The subjects were divided equally in a double-blind manner between the two methods of treatment. A seven points Ankle Function Score (AFS) was tested to evaluate the effectiveness of each method and higher AFS indicates higher level of recovery. At the end, the following information was gathered.
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+ & Control & Treatment\\
+\midrule
+Number of subjects & 100 & 100\\
+Mean AFS & 5.4 & 6.5\\
+Standard deviation of AFS & 0.8 & 0.6\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+Using 5\% level of significance, test whether treatment is better than control.
+\qtag{(2082, 5 marks)}
+\item Write short notes on:
+i) Parametric and non parametric test.
+ii) Type I and type II error in testing of hypothesis
+\qtag{(2082, 5 marks --- shared with Unit 3: 2.5 marks each)}
+\item An experiment was performed to compare the abrasive wear of two different laminated materials. Fifty pieces of material 1 were tested by exposing each piece to a machine measuring wear. Sixty pieces of material 2 were similarly tested. In each case, the depth of wear was observed. The sample of material 1 gave an average wear of 84.4 units with a sample standard deviation of 3.5, while the sample of material 2 gave an average of 80.2 with a sample standard deviation of 2.7. Can we conclude at 1\% level of significance that the average abrasive wear of material 1 is more than that of material 2?
+\qtag{(2083, 10 marks)}
+\item A physical model suggests that the mean temperature increase in the water used as coolant in a compressor should not be more than 5\ensuremath{^\circ}C. Temperature increase in the coolant measured on 7 independent runs of the compressing unit revealed the following data: 5.1, 6.4, 5.9, 6.5, 4.9, 5.7 and 4.3. Do the data contradict the assertion of the physical model? Test at 5\% level of significance.
+\qtag{(2083, 5 marks)}
+\item There are two software developer in incubation officer. First developer face 21 box while applying 500 logics. similarly another developers faces 3 box in 100 logics. Are two developer differ significantly in their performance?
+\qtag{(Model Set I, 5 marks)}
+\item A study was conducted to IT students to complete a certain maze. The following data revels the time taken in seconds to complete the maze by eight students each BCA and Bcs. CSIT
+\begin{center}\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+BCA & 8 & 12 & 13 & 9 & 3 & 8 & 14 & 11\\
+CSIT & 10 & 15 & 10 & 11 & 4 & 7 & 12 & 10\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+Can it can be concluded that the Bsc students are more efficient than BCA student. Use 5\% level of significant.
+\qtag{(Model Set II, 10 marks)}
+\item A manufacture claim that their widget is more reliable than their main competitors. In order to verify this a sample of 65 widget from manufacturer's range was taken. This mean rate found to be 992 per 1000 with sd 15 per 1000. previous studies have shown that the mean pass rate of all weight on the market is 979 per 1000. Test the manufacturer's claim at 5\% level of significance.
+\qtag{(Model Set II, 5 marks)}
+\end{enumerate}
+\clearpage
+\hypertarget{u-stat-ii-3}{}
+\label{u-stat-ii-3}
+\pdfbookmark[2]{Unit 3: Non Parametric Test}{u-stat-ii-3}
+{\fontsize{14}{17}\selectfont\bfseries Unit 3: Non Parametric Test (8 Hrs.)}\par
+\vspace{4pt}
+\begin{enumerate}[leftmargin=*,itemsep=5pt,topsep=2pt,label=\arabic*.]
+\item The following data related to the number of children classified according to the type of feeding and nature of teeth.
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}llr@{}}
+\toprule
+Type of feed & Nature of teeth & \\
+\midrule
+ & Normal & Defective\\
+Breast & 18 & 12\\
+Bottle & 2 & 13\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+Do the information provide sufficient evidence to conclude that type of feeding and nature of teeth are dependent? Use chi square test at 5\% level of significance.
+\qtag{(2075, 5 marks)}
+\item A chemist use three catalyst for distilling alcohol and lay out were tabulated below:
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Catalyst & Alcohol (in cc) &  &  &  & \\
+C1 & 380 & 430 & 410 &  & \\
+C2 & 290 & 350 & 270 & 250 & 270\\
+C3 & 400 & 380 & 450 &  & \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+Are there any significant differences between catalyst? Test at 5\% level of significance. Use Kruskal Walli's H test
+\qtag{(2075, 5 marks)}
+\item Write short notes of the following :
+\begin{enumerate}[label=(\roman*),leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item Need of non parametric statistical methods.
+\item Efficiency of Randomized Block Design relative to Completely Randomized Design
+\end{enumerate}
+\qtag{(2075, 5 marks --- shared with Unit 5: 2.5 marks each)}
+\item A survey was conduct to see the association between hacking status of the email and the type of email account. The survey has reported the following cross tabulation.
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}llr@{}}
+\toprule
+Type of e-mail account & Hacking status & \\
+\midrule
+ & Yes & No\\
+Yahoo & 60 & 15\\
+Gmail & 20 & 120\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+Do the information provide sufficient evidence to conclude that the type email account and the hacking status is associated? Use Chi-square test at 1\% level of significance.
+\qtag{(2077, 5 marks)}
+\item Use Mann-Whitney U test to assess whether the following satisfaction score based on the performance of two different special types of gadgets at 5\% level of significance.
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Gadget A & 50 & 40 & 30 & 20\\
+Gadget B & 40 & 30 & 10 & 40\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+\qtag{(2077, 5 marks)}
+\item Apply the Mann-Whitney U test for examining the following knowledge score on IT among two groups of IT workers at a 5\% level of significance.
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Group A: & 5 & 8 & 2 & 7 & 6\\
+Group B: & 9 & 12 & 4 & 6 & \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+\qtag{(2078, 5 marks)}
+\item A survey was conduct to see the association between hacking status of the email and the type of email account. The survey has reported the following cross tabulation.
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}llr@{}}
+\toprule
+Type of e-mail account & Hacking status & \\
+\midrule
+ & Yes & No\\
+Yahoo & 60 & 15\\
+Gmail & 20 & 120\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+Do the information provide sufficient evidence to conclude that the type email account and the hacking status is associated? Use Chi-square test at 1\% level of significance.
+\qtag{(2078, 5 marks)}
+\item Write short notes on the following:
+\begin{enumerate}[label=(\roman*),leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item The rationale of using the non-parametric statistical test
+\item Estimation of minimum size for the given proportion
+\end{enumerate}
+\qtag{(2078, 5 marks --- shared with Unit 1: 2.5 marks each)}
+\item What do you mean by non parametric test? Write down advantages of non parametric test over parametric tests?
+\qtag{(2079, 5 marks)}
+\item Bank of Nepal recorded the sex of first 30 customers who appeared last Monday with notation M M F M M F M F F M M M F F M F F M F F M F F F M F M M M F F. At the 0.005 level of significance, test the randomness of this sequence.
+\qtag{(2079, 5 marks)}
+\item Social media users use a variety of devices to access social networking; mobile phones are increasingly popular. However is there a difference in the various age groups in the proportions of social media users who use their mobile phone to access social networking? A study showed the following results for the different age groups.
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Use mobile phones to access social networking? & Age &  & \\
+\midrule
+18-34 & 35-64 & 65+ & \\
+Yes & 60 & 37 & 14\\
+No & 40 & 63 & 86\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+At the 0.05 level of significance, is there evidence of a difference among the age groups with respect to use of mobile phones for accessing social networking?
+\qtag{(2079, 5 marks)}
+\item In an experiment to determine which of three different missile systems is preferable, the propellant burning rate is measuresd. The data after coding are given in the table. Use Kruskal-Wallis test (significance level of 0.01) to test the hypothesis that the propellant burning rates are same for three missile systems.
+\begin{center}\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Missile system I & 22.3 & 16.7 & 22.7 & 19.3 & 18.5 &  & \\
+Missile system II & 23.4 & 19.5 & 17.5 & 20.8 & 16.0 & 19.9 & \\
+Missile system III & 18.4 & 19.5 & 17.8 & 18.0 & 19.6 & 22.8 & 17.1\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+\qtag{(2080, 10 marks)}
+\item A random sample of students is asked their opinion on proposed core curriculum change. The results are as follows:
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Class & Options & \\
+\midrule
+Favoring & Opposing & \\
+Freshman & 125 & 80\\
+Sophomore & 60 & 140\\
+Junior & 50 & 60\\
+Senior & 40 & 55\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+Test the hypothesis that opinion on the change is independent of class standing. Use 0.01 significance level.
+\qtag{(2080, 5 marks)}
+\item Write short notes on any two:
+a. Difference betweeen parametric and non-parametric test.
+b. Required assumptions for linear regression model.
+c. Stochastic process.
+\qtag{(2080, 5 marks --- shared with Units 4 and 6: 1.7 marks each)}
+\item Based on interviews of couples seeking divorce, a social worker complies the following data related to the period of acquaintanceship before marriage and the duration of marriage:
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Acquaintanceship before marriage & Duration of marriage & Total & \\
+\midrule
+ & Less than or equals to 5 years & More than 5 years & \\
+Below 0.5 year & 15 & 7 & 22\\
+0.5 – 1.5 years & 26 & 22 & 48\\
+Over 1.5 years & 19 & 11 & 30\\
+Total & 60 & 40 & 100\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+Perform a test to determine if the data substantiate an association between the duration of a marriage and the acquaintanceship prior to marriage. Use 5\% level of significance.
+\qtag{(2081, 5 marks)}
+\item Company A recently developed an epoxy painting process for corrosion protection on exhaust components. Mr.Y, the owner, wishes to determine whether the lengths of life for the paint are equal for three different conditions: saltwater, fresh-water without weeds, and freshwater with a heavy concentration of weeds. Accelerated-life tests were conducted in the laboratory, and the number of hours the paint lasted before peeling was recorded.
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Condition & Value 1 & Value 2 & Value 3 & Value 4 & Value 5\\
+\midrule
+Saltwater & 167.4 & 189.6 & 177.2 & 168.4 & 180.3\\
+Freshwater without weeds & 160.5 & 177.6 & 185.3 & 170.9 & 176.6\\
+Fresh water with weeds & 180.7 & 164.4 & 172.9 & 169.2 & 170.7\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+Use the Kruskal-Wallis test at 0.01 level of significance to determine whether the lasting quality of the paint is same for the three water conditions.
+\qtag{(2082, 10 marks)}
+\item A study was conducted to determine the effect of early child care on infant-mother attachment patterns. In the study, 90 infants were classified as either "secure" or "anxious" using the Ainsworth strange situation paradigm. In addition, the infants were classified according to the average number of hours per week that they spent in child care. The data were presented in the table.
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+ & Low (0-5 hours) & Moderate (6-19 hours) & High (20-54)\\
+\midrule
+Secure & 21 & 35 & 5\\
+Anxious & 10 & 11 & 8\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+Do the data provide sufficient evidence to indicate that there is a difference in attachment pattern for the infants depending on the amount of the time spent in child care? Use 5\% level of significance.
+\qtag{(2082, 5 marks)}
+\item Write short notes on:
+i) Parametric and non parametric test.
+ii) Type I and type II error in testing of hypothesis
+\qtag{(2082, 5 marks --- shared with Unit 2: 2.5 marks each)}
+\item A large corporation is interested in determining whether a relationship exists between the commuting time of its employees and the level of stress-related problems on the job. A study of 126 workers reveals the following:
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Commuting Time & High & Moderate & Low & Total\\
+\midrule
+Under 20 min & 10 & 6 & 18 & 34\\
+20–45 min & 18 & 9 & 30 & 57\\
+Over 45 min & 20 & 7 & 8 & 35\\
+Total & 48 & 22 & 56 & 126\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+At 0.05 level of significance, is there evidence of a significant relationship between commuting time and stress level?
+\qtag{(2083, 5 marks)}
+\item Write short notes on: a) Importance of statistics in the Information Technology field b) Difference between parametric and non-parametric tests
+\qtag{(2083, 5 marks --- shared with Unit 1: 2.5 marks each)}
+\item The following are the final examination marks of three group of students who were taught computer by three different methods.
+\begin{center}\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Method I & 94 & 88 & 91 & 74 & 87 & 97 & \\
+Method II & 85 & 82 & 79 & 84 & 61 & 72 & 80\\
+Method III & 89 & 67 & 72 & 76 & 69 &  & \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+Are all three methods equally effective? Use H tests at 5\% level of significance.
+\qtag{(Model Set I, 10 marks)}
+\item In 20 toss of a coin the following sequence of head(H) and tail(H) is obtained HHTTTHTHHHTTHHTTHHTT, Test at 5\% level of significance whether the sequence is random.
+\qtag{(Model Set I, 5 marks)}
+\item The following table gives the results of flower color and type of leaf.
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Flower Color & Flat & Curled\\
+\midrule
+Pink & 2 & 30\\
+Red & 9 & 12\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+Examine the vaccine has a effect in controlling the disease
+\qtag{(Model Set I, 5 marks)}
+\item What are parametric and non-parametric test? Write some advantage and disadvantage of non-parametric test.
+\qtag{(Model Set II, 5 marks)}
+\item Life in years of two types of electronic motors used in irrigation of farms are given below
+\begin{center}\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+M1 & 3 & 6 & 7 & 4 & 3 & 5 & 5 & 4 & 3\\
+M2 & 4 & 3 & 5 & 6 & 3 & 2 & 4 & 7 & 6\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+Is there any significant different between two types of motors? Use Kolmogorov Smirnov test at 5\% level of significance.
+\qtag{(Model Set II, 5 marks)}
+\item Five laptop users were asked for the acceptability of four brands for daily use. The responses of acceptability (A) and rejection (R) are given below
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+Users & Brands &  &  & \\
+Alpha & Beta & Delta & Gamma & \\
+H1 & A & R & A & R\\
+H2 & R & A & A & R\\
+H3 & R & A & R & A\\
+H4 & A & R & R & R\\
+H5 & A & A & R & A\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+Test whether is any significance difference between brands with respect to acceptability, Use (Cochran Q test)
+\qtag{(Model Set II, 5 marks)}
+\end{enumerate}
+\clearpage
+\hypertarget{u-stat-ii-4}{}
+\label{u-stat-ii-4}
+\pdfbookmark[2]{Unit 4: Multiple Correlation and Regression}{u-stat-ii-4}
+{\fontsize{14}{17}\selectfont\bfseries Unit 4: Multiple Correlation and Regression (6 Hrs.)}\par
+\vspace{4pt}
+\begin{enumerate}[leftmargin=*,itemsep=5pt,topsep=2pt,label=\arabic*.]
+\item What is Multiple Linear Regression (MLR)? From following information of variables \ensuremath{X_{1}} , \ensuremath{X_{2}} , and Y.
+\ensuremath{\Sigma}\ensuremath{X_{1}} = 272, \ensuremath{\Sigma}\ensuremath{X_{2}} = 441, \ensuremath{\Sigma}Y= 147, \ensuremath{\Sigma}\ensuremath{X_{1}^{2}} = 7428, \ensuremath{\Sigma}\ensuremath{X_{2}^{2}} =19461, \ensuremath{\Sigma}\ensuremath{Y^{2}} = 2173, \ensuremath{\Sigma}\ensuremath{X_{1}}Y = 4013, \ensuremath{\Sigma}\ensuremath{X_{1}} \ensuremath{X_{2}} = 12005, \ensuremath{\Sigma}\ensuremath{X_{2}} Y = 6485, n=10.
+Fit a regression equation Y on \ensuremath{X_{1}} and \ensuremath{X^{2}}. Interpret the regression coefficients.
+\qtag{(2075, 10 marks)}
+\item Suppose we are given following information with n=7, multiple regression model is
+\(\hat{A} = 8.15 + 0.6X_{1} + 0.54X_{2}\)
+Here , Total sum of square = 1493, and Sum of square due to error = 91 Find i) \ensuremath{R^{2}} and interpret it. ii) Test the overall significance of model
+\qtag{(2075, 5 marks)}
+\item It was reported somewhere that children whenever plays the game in computer, they used the computer very roughly which may reduce the lifetime of a computer. The random access memory (RAM) of a computer also plays a crucial role on the lifetime of a computer. A researcher wanted to examine how the lifetime of a personal computer which is used by children is affected by the time (in hours) spends by the children per day to play games and the available random access memory (RAM) measured in megabytes (MB) of a used computer. The data is provided in following table.
+\begin{center}\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Lifetime (years) & 5 & 1 & 7 & 2 & 3 & 4 & 6\\
+Play time (hours)/day & 2 & 8 & 1 & 5 & 6 & 3 & 2\\
+RAM in MB) & 8 & 2 & 6 & 3 & 2 & 4 & 7\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+Identify which one is dependent variable? Solve this problem using multiple linear regression model and provide problem specific interpretations based on the regression model developed.
+\qtag{(2077, 10 marks)}
+\item Write shorts notes on the following:
+\begin{enumerate}[label=(\roman*),leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item Test of equality of two variances
+\item Adjusted \ensuremath{R^{2}}
+\end{enumerate}
+\qtag{(2077, 5 marks --- shared with Unit 2: 2.5 marks each)}
+\item A study was conducted among IT officers working in different IT Centers in Kathmandu valley. One of the objectives of the study was to quantify the effect of age and working hours per day on Computer Vision Syndrome (CVS). The CVS was measured in a continuum measurement scale varying from 0 to 50. A few parts of the data were taken randomly from the surveyed data and provided in the following table for the statistical analysis.
+\begin{center}\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Respondent's ID & 001 & 007 & 125 & 231 & 99 & 299 & 145\\
+Scales of CVS & 6 & 7 & 5 & 11 & 3 & 29.0 & 28\\
+Age of respondents (in years) & 24 & 26 & 30 & 41 & 47 & 50 & 52\\
+Working hour(per day) & 4 & 5 & 6 & 8 & 3 & 6 & 7\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+Recognize which one is the dependent variable. Assuming that the relationship between CVS, age, and working hours is linear. Fit a multiple linear regression model to address the objective of the study and interpret the model appropriately.
+\qtag{(2078, 10 marks)}
+\item What are the required conditions for error variable in multiple regression analysis? The Internal Revenue Service (IRS) is trying to estimate the monthly amount of unpaid taxes discovered by its auditing division. The IRS estimated this figure on the basis of field auditing labor hours and number of hours of its computers used. The table given below presents these data for the last ten months.
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Month & (\ensuremath{X_{1}} ) Field Audit Labor Hours in 100 & (\ensuremath{X_{2}} ) Computer Hours in 100 & (Y) Actual Unpaid Taxes Discovered million of dollars\\
+\midrule
+Jan & 45 & 16 & 29\\
+Feb & 42 & 14 & 24\\
+Mar & 44 & 15 & 27\\
+April & 45 & 13 & 25\\
+May & 43 & 13 & 26\\
+June & 46 & 14 & 28\\
+Jul & 44 & 16 & 30\\
+Aug & 45 & 16 & 28\\
+Sep & 44 & 15 & 28\\
+Oct & 43 & 15 & 27\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+Given \ensuremath{\sumop}YX 1 =12005, \ensuremath{\sumop}YX 2 =4013, \ensuremath{\sumop}\ensuremath{X_{1}} \ensuremath{X_{2}} =6485, \ensuremath{\sumop}\ensuremath{Y^{2}} =7428, \ensuremath{\sumop}\ensuremath{X_{1}^{2}} =19461, \ensuremath{\sumop}\ensuremath{X_{2}^{2}} =2173
+i. Develop the estimating equation best describing these data.
+ii. Interpret the value of regression coefficients.
+iii. Estimate the actual unpaid tax for field if audit labour hours is 4200 and computer hours is 1600 hours.
+\qtag{(2079, 10 marks)}
+\item The following ANOVA summary table was obtained from a multiple regression model with two independent variables:
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrrll@{}}
+\toprule
+Souce of variation & Sum of square & Degree of freedom & Mean sum of square & F-value\\
+\midrule
+Regression & 12.62 & 2 & ? & ?\\
+Error & 0.78 & 12 & ? & \\
+Total & 13.40 & 14 &  & \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+i. Determine the mean sum square due to regression, the mean sum square due to error and F-value.
+ii. Test the significance of overall model at 5\% level of significance.
+iii. Compute coeff of determination and interpret its value.
+iv. Find standard error of estimate.
+\qtag{(2079, 5 marks)}
+\item Write short notes on the following.
+i. Partial and multiple correlation coefficient.
+ii. Properties of good estimator.
+\qtag{(2079, 5 marks --- shared with Unit 1: 2.5 marks each)}
+\item A computer manager needs to know how efficiency of her new computer program depends on the size of incoming data and how many tables are used to arrange each data set. Efficiency will be measured the number of processed requests per hour. Applying the program to data set of different sizes and number of tables are used, she gets the following results.
+\begin{center}\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Processed requests, Y & 16 & 26 & 17 & 41 & 50 & 55 & 40\\
+Data size, (gigabytes), \ensuremath{X_{1}} & 15 & 10 & 10 & 8 & 7 & 7 & 6\\
+Number of tables, \ensuremath{X_{2}} & 1 & 2 & 10 & 10 & 20 & 20 & 4\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+The regression equation obtained is Y = 52.7 - 2.87 \ensuremath{X_{1}} + 0.85 \ensuremath{X_{2}} .
+Total sum of square = 1452
+Sum of square due to regression = 1143.3.
+a) Interpret the values of regression coefficients \ensuremath{b_{1}} and \ensuremath{b_{2}} .
+b) Test the significance of the regression model at 0.05 level of significance.
+c) Is there significant relationship between processed request and number of tables at 0.05 level of significance? Given standard error of \ensuremath{b_{2}} =0.55.
+d) What percentage of variation of processed requests is explained by data size and number of tables?
+e) Compute standard error of estimate.
+f) Estimate the number of processed requests if data size is 9 gigabytes and number of tables used are 8.
+\qtag{(2080, 10 marks)}
+\item Define multiple correlation. In a trivariate distribution \ensuremath{X_{1}} , \ensuremath{X_{2}} , and \ensuremath{X_{3}}, the simple correlation coefficients are given as \ensuremath{r_{12}} = 0.5, \ensuremath{r_{23}} =0.6 and \ensuremath{r_{13}} =0.7. Find
+i. partial correlation coefficient between \ensuremath{X_{1}} an \ensuremath{X_{2}} keeping \ensuremath{X_{3}} constant.
+ii. multiple correlation coefficient assuming \ensuremath{X_{1}} as dependent variable.
+\qtag{(2080, 5 marks)}
+\item Write short notes on any two:
+a. Difference betweeen parametric and non-parametric test.
+b. Required assumptions for linear regression model.
+c. Stochastic process.
+\qtag{(2080, 5 marks --- shared with Units 3 and 6: 1.7 marks each)}
+\item Explain the purpose of applying multiple regression analysis. Following table shows the scores (\(Y\)) made by ten assemblies –line employees on a test design to measure the job satisfaction. It also shows the scores made on an aptitude test (\(X_1\)) and number of days absent (\(X_2\)) during the past year (excluding vacation).
+\begin{center}\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrrrrrrrrrr@{}}
+\toprule
+\(Y\) & 64 & 70 & 85 & 50 & 60 & 72 & 75 & 55 & 80 & 70\\
+\(X_1\) & 6 & 6 & 9 & 5 & 6 & 7 & 8 & 6 & 8 & 6\\
+\(X_2\) & 2 & 1 & 0 & 8 & 2 & 1 & 5 & 9 & 1 & 1\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+i) Find the multiple regression equation for the sample data. ii) Interpret the value of regression coefficients b\ensuremath{_{1}} and b\ensuremath{_{2}}. iii) Estimate the score of an employee whose aptitude test score is 9 and number of absent days are 6.
+\qtag{(2081, 10 marks)}
+\item Explain the concept of multiple and partial correlation coefficients. Consider three variables \(X_1\), \(X_2\) and \(X_3\). If
+\(r_{12} = 0.40\), \(r_{23} = 0.50\) and \(r_{13} = 0.6\) find \(R_{123}\) and \(r_{234}\).
+\qtag{(2081, 5 marks)}
+\item A multiple regression equation yields the following results:
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Source & Sum of square & Degree of freedom\\
+\midrule
+Regression & 740 & 2\\
+Error & 510 & 17\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+i) What is the total sample size? ii) How many independent variables are being considered? iii) Compute the coefficient of determination and interpret its value. iv) Compute the standard error of estimate. v) Test the hypothesis that the overall fit of the model is significant or not. Assume \ensuremath{\alpha}=0.05.
+\qtag{(2081, 5 marks)}
+\item The following sample data were collected to determine the relationship between two processing variables and the current gain of a transistor in an integrated circuit.
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Diffusion time in hours (x1) & Sheet resistance ohm-cm (x2) & Current gain (y)\\
+\midrule
+1.5 & 65 & 5.2\\
+1.2 & 140 & 9.8\\
+0.5 & 70 & 7.5\\
+2.7 & 92 & 10.8\\
+1.6 & 123 & 12.6\\
+0.3 & 105 & 9.1\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+(i) Fit a regression equation and use this equation to estimate the expected current gain when the diffusion time is 1.8 hours and the sheet resistance is 90 ohm –cm.
+(ii) Compute the coefficient of multiple determination and interpret its value.
+\qtag{(2082, 10 marks)}
+\item The following ANOVA summary table was obtained from a multiple regression model with two independent variables.
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+Source of Variation & Sum of square & Degree of freedom & Mean sum of square & F-value\\
+\midrule
+Regression & 60 & ? & ? & ?\\
+Error & ? & ? & ? & \\
+Total & 190 & 20 &  & \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+i) Fill in the blanks. ii) Test the significance of the overall regression model at 5\% level of significance.
+\qtag{(2082, 5 marks)}
+\item The following table presents measurements of mean noise levels in dBA (y), roadway width in m (x\ensuremath{_{1}}) and vehicles’ mean speed in km/h (x\ensuremath{_{2}}) for 8 locations in Kathmandu.
+\begin{center}\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+y & 78 & 78 & 80 & 81 & 79 & 82 & 83 & 77\\
+\ensuremath{x^{1}} & 6 & 8 & 10 & 9 & 11 & 7 & 6 & 8\\
+\ensuremath{x^{2}} & 40 & 42 & 53 & 57 & 52 & 50 & 40 & 45\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+a) Develop a multiple regression equation to predict the mean noise levels using roadway width and mean speed as predictors. b) Estimate the mean noise level for a location where the roadway width is 12 m and the vehicles’ mean speed is 54 km/h. c) Interpret the values of the regression coefficients. d) Compute the coefficient of multiple determination and interpret its value.
+\qtag{(2083, 10 marks)}
+\item The following table give information about the blood pressure level of different age at different weight
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Blood Pressure & 147 & 125 & 160 & 118 & 149 & 128\\
+Age & 56 & 42 & 72 & 36 & 63 & 47\\
+Wt & 65 & 90 & 60 & 85 & 75 & 80\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+What will be the blood pressure of a person at age 55 and having weight 85 kg. Also compute the standard error.
+\qtag{(Model Set I, 10 marks)}
+\item If \ensuremath{r_{12}} = 0.8, \ensuremath{r_{13}} = 0.77 and \ensuremath{r_{23}} = 0.69 then find \ensuremath{R_{2.13}} and \ensuremath{r_{23.1}}
+\qtag{(Model Set I, 5 marks)}
+\item The table shows the corresponding vales of the three variables Y, \ensuremath{X_{1}} and \ensuremath{X_{2}}
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Y & 6 & 11 & 10 & 7 & 5 & 12\\
+\ensuremath{X_{1}} & 1 & 3 & 2 & -2 & 3 & 6\\
+\ensuremath{X_{2}} & 3 & -1 & 2 & 4 & 7 & 3\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+Estimate the Y when \ensuremath{X_{1}} = -9 and \ensuremath{X_{2}} = 4
+\qtag{(Model Set II, 10 marks)}
+\item For the following data consists \ensuremath{r_{12}} = 0.8, \ensuremath{r_{23}} = 0.9 and \ensuremath{r_{13}} = 0.82 find the \ensuremath{r_{23.1}} and \ensuremath{R_{1.23}} interpreted the results.
+\qtag{(Model Set II, 5 marks)}
+\end{enumerate}
+\clearpage
+\hypertarget{u-stat-ii-5}{}
+\label{u-stat-ii-5}
+\pdfbookmark[2]{Unit 5: Design of Experiment}{u-stat-ii-5}
+{\fontsize{14}{17}\selectfont\bfseries Unit 5: Design of Experiment (10 Hrs.)}\par
+\vspace{4pt}
+\begin{enumerate}[leftmargin=*,itemsep=5pt,topsep=2pt,label=\arabic*.]
+\item What do you mean by Latin Square Design? Write down its merit and demerit. Set up the analysis of variance for the following result of design.
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lll@{}}
+\toprule
+A (10) & B (15) & C (20)\\
+B (25) & C (10) & A (15)\\
+C (25) & A (20) & B (15)\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+\qtag{(2075, 10 marks)}
+\item Consider the partially completed ANOVA table table below. Complete the ANOVA table and answer the following.
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+Source of Variation & Sum of Square & Degree of freedom & Mean sum of square & F value\\
+\midrule
+column & 72 & ? & ? & 2\\
+Rows & ? & ? & 36 & ?\\
+Treatments & 180 & 3 & ? & ?\\
+Error & ? & 6 & 12 & \\
+Total & ? & ? &  & \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+\begin{enumerate}[label=(\roman*),leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item What design was employed?
+\item How many treatments were compared?
+\end{enumerate}
+\qtag{(2075, 5 marks)}
+\item Write short notes of the following :
+\begin{enumerate}[label=(\roman*),leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item Need of non parametric statistical methods.
+\item Efficiency of Randomized Block Design relative to Completely Randomized Design
+\end{enumerate}
+\qtag{(2075, 5 marks --- shared with Unit 3: 2.5 marks each)}
+\item Explain the fundamental concepts of Latin Square Design (LSD) with its necessary conditions. Perform the analysis of variance from the following data and make final comments based on the analysis
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lll@{}}
+\toprule
+A(5) & B(10) & C(15)\\
+C(20) & A(15) & B(10)\\
+B(20) & C(5) & A(10)\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+\qtag{(2077, 10 marks)}
+\item There are three brands of computers namely Dell, Lenovo, and HP. The following are the lifetime of 15 computers in years.
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}llr@{}}
+\toprule
+Serial Number & Computer Brand & Lifetime in years\\
+\midrule
+1 & Dell & 15\\
+2 & Lenovo & 10\\
+3 & HP & 9\\
+4 & Dell & 12\\
+5 & Lenovo & 6\\
+6 & HP & 7\\
+7 & Dell & 4\\
+8 & Lenovo & 8\\
+9 & HP & 13\\
+10 & Dell & 11\\
+11 & HP & 5\\
+12 & Lenovo & 7\\
+13 & Dell & 3\\
+14 & HP & 5\\
+15 & Lenovo & 4\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+Apply appropriate statistical tests to identify whether the average lifetime (in years) is significantly different across three rands of computers at a 5\% level of significance. You can again tabulate the data initially in the required format for statistical analysis.
+\qtag{(2078, 10 marks)}
+\item State the mathematical model for Statistical analysis for m x m LSD for one observation per experimental unit. Also prepare a dummy ANOVA table for this.
+\qtag{(2078, 5 marks)}
+\item What do you understand by "Design of an Experiment"? Physicians depend the laboratory test results when managing the medical problems such as diabetes or epilepsy. In an uniformity test glucose tolerance, three different laboratories were sent n t =5 identical blood samples from a person who had drunk 50 mg. of glucose dissolved in water. The laboratory results are listed below:
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Lab 1 & Lab 2 & Lab 3\\
+\midrule
+12.1 & 9.3 & 10.0\\
+11.7 & 11.1 & 10.5\\
+10.9 & 10.7 & 10.1\\
+10.2 & 10.9 & 11.0\\
+10.6 & 9.0 & 10.4\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+Do data indicate a difference in the average readings for three laboratories? Use \ensuremath{\alpha}=.05
+\qtag{(2079, 10 marks)}
+\item What is Latin Square Design? Under what conditions can this be used? Give lay out and analysis of Latin Square Design.
+\qtag{(2080, 10 marks)}
+\item What do you understand by Design of Experiment? Prepare one way analysis of variance table and carry out the test for the significance of difference in the average yields between different varieties of seed. Given:
+Total sum of squares = 258
+Sum of square between varieties of seed = 50
+Total number of observations = 20
+\qtag{(2080, 5 marks)}
+\item A management consulting company presents a 3-day seminar on project management to various clients. The seminar is basically the same each time it is given. However, sometimes it is presented to high-level managers, sometimes to mid-level managers, and sometimes to low-level managers. The seminar facilitators believe evaluations of the seminar may vary with the audience. Suppose the following data are some randomly selected evaluation scores from different levels of managers after they have attended the seminar. The ratings are on a scale from 1 to 100, with 100 being the highest score. Use a one-way ANOVA to determine whether there is a significant difference in the evaluation according to manager level. The following table gives the scores to the various clients due to different manager levels.
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+High Level & Mid Level & Low Level\\
+\midrule
+85 & 90 & 55\\
+75 & 100 & 75\\
+85 & 95 & 80\\
+60 & 85 & 75\\
+70 & 90 & \\
+ & 75 & \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+\qtag{(2081, 10 marks)}
+\item What do you understand by design of experiments? Give the layout of a Latin Square Design. Explain why the number of treatments tested in a Latin Square Design should not be less than 3?
+\qtag{(2081, 5 marks)}
+\item What is meant by a Randomized block design? What are the assumptions made in the analysis a randomized block design?
+\qtag{(2082, 5 marks)}
+\item A laboratory technician measures the breaking strength of each of 4 kinds of linen thread by means of 4 different instruments, and obtains the following results (in ounces):
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Thread & I1 & I2 & I3 & I4\\
+\midrule
+T\ensuremath{_{1}} & 21 & 22 & 20 & 22\\
+T\ensuremath{_{2}} & 25 & 27 & 27 & 24\\
+T\ensuremath{_{3}} & 25 & 22 & 24 & 26\\
+T\ensuremath{_{4}} & 20 & 21 & 23 & 21\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+Treating the threads as treatments and the instruments as blocks, perform an analysis of variance at 5\% level of significance.
+\qtag{(2083, 10 marks)}
+\item What do you understand by design of experiment? Briefly define the basic principles of a good experimental design.
+\qtag{(2083, 5 marks)}
+\item Consider an experiment with 4 groups, with 8 values in each. For the ANOVA summary table below, fill in all the missing results:
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+Source of Variation & Sum of Squares & Degrees of Freedom & Mean Sum of Squares & F - Value\\
+Among Groups & ? & ? & 80 & ?\\
+Within Groups & 560 & ? & ? & \\
+Total & ? & ? &  & \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+Also, test the significance of the difference between the means of the 4 groups at 5\% level of significance.
+\qtag{(2083, 5 marks)}
+\item The table below represents the yield of 4 \ensuremath{x^{4}} experiment. Carry out the ANOVA
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}llll@{}}
+\toprule
+A18 & B23 & A15 & C12\\
+B16 & C12 & D17 & D19\\
+C23 & A18 & B18 & A23\\
+D19 & D19 & C20 & B18\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+\qtag{(Model Set I, 10 marks)}
+\item Complete the following table for the analysis of variance of design.
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+S.V. & d.f & S.S & MSS & F\\
+\midrule
+Blocks & 3 & 45.5 & ? & ?\\
+Treatments & 4 & ? & ? & ?\\
+Error & ? & ? & 3.6 & ?\\
+Total & ? & 120.89 &  & \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+\qtag{(Model Set I, 5 marks)}
+\item The table given below are the yields of 4 varieties in a 4 replicate experiment in which one observation is missing. Analyze the data after finding missing value
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}llll@{}}
+\toprule
+A 12 & C 19 & B 10 & D 10\\
+C 17 & B 13 & D 7 & A ?\\
+B 21 & D 11 & A 6 & C 19\\
+D 12 & A 7 & C 27 & B 18\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+\qtag{(Model Set II, 10 marks)}
+\item Complete the following table
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+SV & Df & SS & MSS & F\\
+\midrule
+Blocks & 5 & 27 & ? & ?\\
+Treatment & 4 & ? & ? & ?\\
+Error & ? & ? & 4 & \\
+Total & ? & 88 &  & \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+\qtag{(Model Set II, 5 marks)}
+\end{enumerate}
+\clearpage
+\hypertarget{u-stat-ii-6}{}
+\label{u-stat-ii-6}
+\pdfbookmark[2]{Unit 6: Stochastic Process}{u-stat-ii-6}
+{\fontsize{14}{17}\selectfont\bfseries Unit 6: Stochastic Process (9 Hrs.)}\par
+\vspace{4pt}
+\begin{enumerate}[leftmargin=*,itemsep=5pt,topsep=2pt,label=\arabic*.]
+\item Define main component of queuing system.
+\qtag{(2075, 5 marks)}
+\item Jobs are sent to mainframe computer at a rate of 4 jobs per minute. Arrivals are modeled by a binomial process.
+\begin{enumerate}[label=(\roman*),leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item Choose a frame size that makes the probability of a new received during each frame equal to 0.1.
+\item Using the chosen frame compute the probability of more than 4 jobs received during one minute.
+\item Compute mean and variance of inter arrival time?
+\end{enumerate}
+\qtag{(2075, 5 marks)}
+\item Define Markov chain and describe its characteristics.
+\qtag{(2077, 5 marks)}
+\item Every day is generally considered as either sunny or rainy. A sunny day is followed by another sunny day with probability 0.8 whereas a rainy day is followed by a sunny day with probability 0.4 .Suppose it rains on Monday. Make forecasts for Tuesday and Wednesday.
+\qtag{(2077, 5 marks)}
+\item Define the Markov chain and introduce its basic notations. Also, explain the characteristics of a Markov chain.
+\qtag{(2078, 5 marks)}
+\item Define Markov chain and its characteristics.
+\qtag{(2079, 5 marks)}
+\item What are the basic concepts of queuing theory? In a super market, the average arrivals rate of customer is 10 per every 30 minutes following Poisson process. The average time taken by the cashier to list and calculate the customers purchase is 2.5 minutes following exponential distribution. What is the probability that queue length exceeds 6? What is the expected time spent by customer in the system?
+\qtag{(2079, 5 marks)}
+\item Customers of certain Internet service provider connect to the internet at the average rate of 10 new connections per minute. Connections are modelle by binomial counting process.
+a. What frame length gives the probability 0.1 of an arrival during given frame?
+b. Find the mean and variance for the number of seconds between two consecutive connections.
+\qtag{(2080, 5 marks)}
+\item Write short notes on any two:
+a. Difference betweeen parametric and non-parametric test.
+b. Required assumptions for linear regression model.
+c. Stochastic process.
+\qtag{(2080, 5 marks --- shared with Units 3 and 4: 1.7 marks each)}
+\item Explain briefly the queuing theory. Customers arrive at a one-man barber shop according to Poisson process with mean inter arrival time of 12 minutes. Customer spends an average of 10 minutes in the barber’s chair. What is the expected number of customers in the barber shop in the queue?
+\qtag{(2081, 5 marks)}
+\item Define stochastic process. In a town each day is either sunny or rainy. A sunny day is followed by another sunny day with probability 0.8, whereas a rainy is followed by sunny day is with probability 0.4. If it rains on Sunday, make forecast for Monday and Tuesday.
+\qtag{(2082, 5 marks)}
+\item Define stochastic process. In a location, each day is either sunny or rainy. A sunny day is followed by another sunny day with probability 0.8, whereas a rainy day is followed by a sunny day with probability 0.4. It rains on Sunday. Make a forecast for Monday and Tuesday.
+\qtag{(2083, 5 marks)}
+\item Define the stochastic process and classify.
+\qtag{(Model Set I, 5 marks)}
+\item Telephone calls arrives at telephone booth following Poisson distribution at an average of 5 minutes between one and next. The length of phone call is assumed to be experientially distributed with an average of 4 minute
+\begin{enumerate}[label=(\roman*),leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item What is the probability that a person arriving at the booth will have to wait?
+\item What is the average length of queue that forms time to time?
+\end{enumerate}
+\qtag{(Model Set I, 5 marks)}
+\item What is Binomial and Poisson process?
+\qtag{(Model Set II, 5 marks)}
+\item In computer network of a software company arrival of printing message follows poission law on an average at every 10 minutes, printer prints message takes on an average 6 minutes to print following exponential law. Find
+\begin{enumerate}[label=(\roman*),leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item average arrival rate and average service rate for 1 hour
+\item average arrival rate and average rate for 15 min
+\end{enumerate}
+\qtag{(Model Set II, 5 marks)}
+\end{enumerate}
+\end{document}
